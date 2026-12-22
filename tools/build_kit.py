@@ -214,6 +214,7 @@ def main():
     ap.add_argument("--practice", default=None)
     ap.add_argument("--refs", default=None)
     ap.add_argument("--skip", default="")
+    ap.add_argument("--order", default="0,8,1,2,7", help="절 순서(지침 문구 번호). 교안 순서와 맞춘다")
     ap.add_argument("--default-gu", default="강동구", help="처음 열 때 골라 둘 구(주소에 gu가 없고 저장된 구도 없을 때)")
     ap.add_argument("--writing", default=None, help="글 다듬기 규칙.txt 경로 (8번 절에 내려받기 단추)")
     a = ap.parse_args()
@@ -279,6 +280,9 @@ def main():
     body, toc = [], []
     skip = {int(x) for x in a.skip.split(",") if x.strip()}
     sections = [s for s in sections if s["no"] not in skip]
+    if a.order:
+        rank = {int(x): i for i, x in enumerate(a.order.split(",")) if x.strip()}
+        sections.sort(key=lambda s: rank.get(s["no"], 100 + s["no"]))
     for s in sections:
         sid = f"s{s['no']}"
         toc.append(f'<a href="#{sid}">{e(s["title"])}</a>')
@@ -288,7 +292,7 @@ def main():
 <p class="note">웹자보 프로젝트에 올릴 묶음 파일 하나입니다({kit_mb:.1f}MB, 파일 {kit_n}개). 받은 webjabo-kit.zip을 풀지 말고 그대로 프로젝트의 출처 탭에 올립니다. 내 사진 한 장도 함께 올립니다.</p>
 <a class="dl main" href="files/webjabo-kit.zip" download>웹자보 파일 받기 (webjabo-kit.zip)</a>
 {dl_note}
-<p class="note">묶음 안에 상황별 레퍼런스 모아보기 일곱 장, 도우미 코드, 규칙, 글꼴(Pretendard, SIL 오픈 폰트 라이선스), 더불어민주당 · 구의회 로고가 들어 있습니다. 레퍼런스 웹자보의 저작권은 각 의원실에 있습니다.</p>
+<p class="note">묶음 안에 상황별 레퍼런스 모아보기 일곱 장, 도우미 코드, 규칙, 글꼴(Pretendard, SIL 오픈 폰트 라이선스), 더불어민주당 · 구의회 로고와 하단 이름 줄에 쓰는 의회 마크가 들어 있습니다. 레퍼런스 웹자보의 저작권은 각 의원실에 있습니다.</p>
 {refs_html}</div>
 {practice}""")
         if s["no"] == 8 and writing:
