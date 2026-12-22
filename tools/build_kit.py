@@ -258,15 +258,17 @@ def main():
                     '사진은 휴대폰에 있는 행사 사진 아무것이나 씁니다.</p>'
                     '<a class="dl" href="img/practice_outline.png" download>연습용 개요서 받기</a></div>')
 
+    dl_note = ('<p class="note">받은 파일은 아이폰 파일 앱의 다운로드 폴더에 들어갑니다. 눌렀는데 글만 보이거나 아무 일이 없으면 '
+               '이 페이지를 사파리(갤럭시는 크롬)에서 다시 열고 누릅니다. 카카오톡이나 다른 앱 안에서 열린 화면은 파일을 받지 못합니다.</p>')
     writing = ""
     if a.writing:
         if not os.path.exists(a.writing):
             sys.exit(f"글 다듬기 규칙 파일이 없습니다: {a.writing}")
         wname = os.path.basename(a.writing)
         shutil.copy(a.writing, os.path.join(files_dir, wname))
-        writing = (f'<div class="card"><h3>글 다듬기 규칙 파일</h3><p class="note">글 다듬기 프로젝트의 프로젝트 파일에 올립니다. '
+        writing = (f'<div class="card"><h3>글 다듬기 규칙 파일</h3><p class="note">글 다듬기 프로젝트의 출처 탭에 올립니다. '
                    f'AI가 쓴 글에 자주 나오는 패턴 22가지와 고치는 법이 들어 있습니다.</p>'
-                   f'<a class="dl main" href="files/{e(wname)}" download>{e(wname)} 받기</a></div>')
+                   f'<a class="dl main" href="files/{e(wname)}" download>{e(wname)} 받기</a>{dl_note}</div>')
 
     sections = parse(a.md)
     if not sections:
@@ -281,8 +283,9 @@ def main():
         part = [f'<section class="sec" id="{sid}"><h2>{e(s["title"])}</h2>']
         if s["no"] == 1:
             part.append(f"""<div class="card"><h3>웹자보 파일</h3>
-<p class="note">웹자보 프로젝트에 올릴 묶음 파일 하나입니다({kit_mb:.1f}MB, 파일 {kit_n}개). 받은 webjabo-kit.zip을 풀지 말고 그대로 프로젝트 파일에 올립니다. 내 사진 한 장도 함께 올립니다.</p>
+<p class="note">웹자보 프로젝트에 올릴 묶음 파일 하나입니다({kit_mb:.1f}MB, 파일 {kit_n}개). 받은 webjabo-kit.zip을 풀지 말고 그대로 프로젝트의 출처 탭에 올립니다. 내 사진 한 장도 함께 올립니다.</p>
 <a class="dl main" href="files/webjabo-kit.zip" download>웹자보 파일 받기 (webjabo-kit.zip)</a>
+{dl_note}
 <p class="note">묶음 안에 상황별 레퍼런스 모아보기 일곱 장, 도우미 코드, 규칙, 글꼴(Pretendard, SIL 오픈 폰트 라이선스), 더불어민주당 · 구의회 로고가 들어 있습니다. 레퍼런스 웹자보의 저작권은 각 의원실에 있습니다.</p>
 {refs_html}</div>
 {practice}""")
