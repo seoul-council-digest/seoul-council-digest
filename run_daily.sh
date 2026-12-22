@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# 최근 30일(한국 시간 기준)을 모아 docs/ 페이지를 만든다.
+# 수집기 하나가 실패해도 멈추지 않는다. 실패한 구는 fallback.py가 마지막 성공 자료로 채운다.
+set -u
+export TZ=Asia/Seoul
+END=$(date +%Y-%m-%d)
+START=$(python3 -c "import datetime as d;print((d.date.today()-d.timedelta(days=30)).isoformat())")
+cd "$(dirname "$0")"
+
+python3 ordinances/collect.py --from "$START" --to "$END" || echo "조례 수집 실패 또는 일부 실패"
+python3 speeches/collect.py --start "$START" --end "$END" || echo "5분발언 수집 실패 또는 일부 실패"
+
+# 구별 현행 조례 목록: 월요일엔 25개 구 전부, 다른 날엔 7일 넘었거나 지난번에 실패한 구만 받는다
+if [ "$(date +%u)" = "1" ]; then
+  python3 ordinances/current.py || echo "현행 조례 목록 일부 실패(이전 목록 유지)"
+else
+  python3 ordinances/current.py --skip-if-fresh 7 || echo "현행 조례 목록 일부 실패(이전 목록 유지)"
+fi
+
+# 실패한 구는 어제(마지막 성공) 자료로 채우고, 7일 넘은 날짜별 CSV는 파일 이름의 날짜로 지운다
+# (Actions에서는 체크아웃 때 수정 시각이 바뀌어 find -mtime 으로는 지워지지 않는다)
+python3 fallback.py --start "$START" --end "$END" --keep-days 7 || echo "fallback 실패"
+python3 build_site.py --start "$START" --end "$END"
