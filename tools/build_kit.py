@@ -87,15 +87,23 @@ a.dl.main{background:var(--b);color:#fff}
 .frames{display:flex;gap:8px}
 .frames figure{margin:0;flex:1;text-align:center;font-size:14px}
 .frames img{width:100%;border:1px solid #dde1e7;border-radius:6px}
-nav a{margin-right:10px}
+nav a{margin-right:10px}\nsummary{margin:10px 0;cursor:pointer}\nbutton.c.need{background:#b00020}
 """
 
 JS = r"""
 const SLUG = %SLUG%;
 const base = new URL('../', location.href).href.replace(/\/$/, '');
 const sel = document.getElementById('gu');
+const BYSLUG = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
+const q = new URLSearchParams(location.search).get('gu');
+const fromQ = q && (SLUG[q] ? q : BYSLUG[q]);
 const saved = localStorage.getItem('gu');
-if (saved && SLUG[saved]) sel.value = saved;
+if (fromQ) sel.value = fromQ; else if (saved && SLUG[saved]) sel.value = saved;
+function syncUrl(){
+  const u = new URL(location.href);
+  if (sel.value) u.searchParams.set('gu', SLUG[sel.value]); else u.searchParams.delete('gu');
+  history.replaceState(null, '', u);
+}
 function fill(t){
   const gu = sel.value;
   t = t.split('{표 주소}').join(base);
@@ -109,10 +117,17 @@ function render(){
   document.querySelectorAll('pre[data-raw]').forEach(p => { p.textContent = fill(p.dataset.raw); });
   document.getElementById('guwarn').style.display = sel.value ? 'none' : 'block';
 }
-sel.addEventListener('change', () => { localStorage.setItem('gu', sel.value); render(); });
+sel.addEventListener('change', () => { localStorage.setItem('gu', sel.value); syncUrl(); render(); });
 document.querySelectorAll('button.c').forEach(b => b.addEventListener('click', async () => {
   const p = document.getElementById(b.dataset.for);
   const t = p.textContent;
+  if (!sel.value && /\[○○구\]|\{구 주소\}/.test(t)) {
+    b.textContent = '먼저 맨 위에서 우리 구를 고르세요';
+    b.classList.add('need');
+    sel.scrollIntoView({behavior: 'smooth', block: 'center'});
+    setTimeout(() => { b.textContent = '복사'; b.classList.remove('need'); }, 4000);
+    return;
+  }
   let ok = false;
   try { await navigator.clipboard.writeText(t); ok = true; } catch (err) {
     const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta);
@@ -122,6 +137,7 @@ document.querySelectorAll('button.c').forEach(b => b.addEventListener('click', a
   b.classList.toggle('ok', ok);
   setTimeout(() => { b.textContent = '복사'; b.classList.remove('ok'); }, 4000);
 }));
+if (sel.value) syncUrl();
 render();
 """
 
@@ -169,21 +185,36 @@ def main():
         part = [f'<h2 id="{sid}">{s["no"]}. {e(s["title"])}</h2>']
         if s["no"] == 1:
             part.append(f"""<h3>웹자보 키트</h3>
-<p class="note">자보 프로젝트에 올릴 파일 넷입니다. 하나씩 받거나 묶음 하나로 받습니다. 묶음은 파일 앱에서 눌러 풀면 넷이 나옵니다.</p>
-<a class="dl main" href="files/webjabo-kit.zip" download>웹자보 키트 묶음 받기 (zip)</a>
+<p class="note">자보 프로젝트에 올릴 묶음 파일 하나입니다. 받은 webjabo-kit.zip을 풀지 말고 그대로 프로젝트 파일에 올립니다.</p>
+<a class="dl main" href="files/webjabo-kit.zip" download>웹자보 키트 받기 (webjabo-kit.zip)</a>
+<details><summary class="note">묶음이 올라가지 않으면 파일 넷을 따로 받습니다</summary>
 <a class="dl" href="files/compose.py" download>compose.py</a>
 <a class="dl" href="files/{e("자보 규칙.txt")}" download>자보 규칙.txt</a>
 <a class="dl" href="files/Pretendard-Bold.ttf" download>Pretendard-Bold.ttf</a>
 <a class="dl" href="files/Pretendard-Black.ttf" download>Pretendard-Black.ttf</a>
+</details>
 <p class="note">글꼴은 Pretendard(SIL 오픈 폰트 라이선스)입니다. <a href="files/{e(os.path.basename(LICENSE))}">라이선스 전문</a></p>
 <div class="frames"><figure><img src="img/frame_A.png" alt="A 활동 보고 틀"><figcaption>A 활동 보고</figcaption></figure>
 <figure><img src="img/frame_B.png" alt="B 행사 안내 틀"><figcaption>B 행사 안내</figcaption></figure>
 <figure><img src="img/frame_C.png" alt="C 성과 숫자 틀"><figcaption>C 성과 숫자</figcaption></figure></div>
 {practice}""")
+        k = 0
         for it in s["items"]:
             n += 1
+            k += 1
             pid = f"t{n}"
-            part.append(f'<h3>{e(it["label"])}</h3>')
+            label = it["label"]
+            m = re.match(r"^(\d+-\d+)\.\s*(.*)$", label)
+            if m:
+                num, label = m.group(1), m.group(2)
+            elif len(s["items"]) == 1:
+                num = str(s["no"])
+            else:
+                num = f'{s["no"]}-{k}'
+            head, _, rest = label.partition(". ")
+            part.append(f'<h3>{e(num)} · {e(head)}</h3>')
+            if rest:
+                part.append(f'<p class="note">{e(rest)}</p>')
             part.append(f'<pre id="{pid}" data-raw="{e(it["text"])}">{e(it["text"])}</pre>')
             part.append(f'<button class="c" data-for="{pid}">복사</button>')
         body.append("\n".join(part))
