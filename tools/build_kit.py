@@ -146,13 +146,14 @@ footer{max-width:720px;margin:0 auto;padding:0 16px 40px;color:var(--sub);font-s
 
 JS = r"""
 const SLUG = %SLUG%;
+const DEFAULT_GU = %DEFAULT_GU%;
 const base = new URL('../', location.href).href.replace(/\/$/, '');
 const sel = document.getElementById('gu');
 const BYSLUG = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
 const q = new URLSearchParams(location.search).get('gu');
 const fromQ = q && (SLUG[q] ? q : BYSLUG[q]);
 const saved = localStorage.getItem('gu');
-if (fromQ) sel.value = fromQ; else if (saved && SLUG[saved]) sel.value = saved;
+if (fromQ) sel.value = fromQ; else if (saved && SLUG[saved]) sel.value = saved; else if (SLUG[DEFAULT_GU]) sel.value = DEFAULT_GU;
 function syncUrl(){
   const u = new URL(location.href);
   if (sel.value) u.searchParams.set('gu', SLUG[sel.value]); else u.searchParams.delete('gu');
@@ -213,6 +214,7 @@ def main():
     ap.add_argument("--practice", default=None)
     ap.add_argument("--refs", default=None)
     ap.add_argument("--skip", default="")
+    ap.add_argument("--default-gu", default="강동구", help="처음 열 때 골라 둘 구(주소에 gu가 없고 저장된 구도 없을 때)")
     ap.add_argument("--writing", default=None, help="글 다듬기 규칙.txt 경로 (8번 절에 내려받기 단추)")
     a = ap.parse_args()
 
@@ -321,7 +323,7 @@ def main():
 {"".join(body)}
 </main>
 <footer>문구는 ChatGPT가 표에 없는 내용을 지어내지 않게 만들었습니다. 그래도 답에 붙은 원문 링크를 열어 확인한 뒤 씁니다.</footer>
-<script>{JS.replace("%SLUG%", json.dumps(SLUG, ensure_ascii=False))}</script>
+<script>{JS.replace("%SLUG%", json.dumps(SLUG, ensure_ascii=False)).replace("%DEFAULT_GU%", json.dumps(a.default_gu, ensure_ascii=False))}</script>
 </body></html>
 """
     with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
