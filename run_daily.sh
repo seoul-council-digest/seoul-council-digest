@@ -20,9 +20,9 @@ fi
 # 실패한 구는 어제(마지막 성공) 자료로 채우고, 7일 넘은 날짜별 CSV는 파일 이름의 날짜로 지운다
 # (Actions에서는 체크아웃 때 수정 시각이 바뀌어 find -mtime 으로는 지워지지 않는다)
 python3 fallback.py --start "$START" --end "$END" --keep-days 7 || echo "fallback 실패"
-# 조례 본문(제1조 목적·조 제목)을 받아 두어 이름이 다른 같은 조례도 찾는다. 새 조례는 모두,
-# 각 구 현행 조례는 하루 600건씩 이어서 받는다(받은 것은 다시 받지 않는다)
-python3 ordinances/texts.py --limit 600 || echo "조례 본문 받기 일부 실패"
+# 조례 본문(제1조 목적·조 제목)은 필요한 것만 받는다: 새 조례, 그리고 구마다 그 새 조례와
+# 제목이 닮은 현행 조례 몇 개. 현행 조례를 통째로 받지 않는다(받은 것은 다시 받지 않는다)
+python3 ordinances/texts.py --limit 300 || echo "조례 본문 받기 일부 실패"
 # 5분발언은 최근 90일까지 쌓아 둔다(speeches_90.html). 매일 받는 것은 30일 그대로
 python3 speeches/archive.py --end "$END" --keep-days 90 || echo "5분발언 90일 모음 실패"
 python3 build_site.py --start "$START" --end "$END"

@@ -6,12 +6,14 @@
     정확  정규화한 이름(서울특별시 ○○구 접두를 뗀 이름)이 띄어쓰기를 빼고 똑같다
     비슷  loose_key()가 같다: 구 이름·'서울특별시'·'에 관한/등에 관한/에 대한'·가운뎃점을 지우고,
           끝의 '조례'와 '지원·운영·설치·설치 및 운영·기본·활성화·진흥·육성·촉진·증진·관리' 같은 꼬리말을 뗀 뒤 비교
-    내용 겹침  이름은 다르지만 본문(제1조 목적과 조 제목)이 많이 겹치는 조례가 있다 (유사도 0.5 이상)
-    확인 필요  본문이 어느 정도 겹치는 조례가 있다 (0.3 이상 0.5 미만). 있는 것으로도 없는 것으로도 단정하지 않는다
-    없음  위 어느 것도 아니다
+    그 밖에는 제목이 닮은 조례(제목 글자 두 개 묶음 유사도 0.25 이상, 많아야 셋)만 골라 본문을 견준다.
+    그 구의 조례 전부를 받지 않는다. 예: 양천구 '폐의약품의 처리에 관한 조례'의 후보는
+    강동구 '불용의약품 등의 관리에 관한 조례'(제목 0.26)이고 본문이 0.68로 겹친다.
+    내용 겹침  후보와 본문(제1조 목적과 조 제목)이 많이 겹친다 (0.5 이상)
+    확인 필요  본문이 어느 정도 겹치거나(0.3 이상) 후보의 본문을 아직 받지 못했다. 있다고도 없다고도 단정하지 않는다
+    없음  제목이 닮은 조례가 없거나, 후보 본문이 모두 덜 겹친다
     만든 구  이번 기간에 이 조례를 제정한 구
-본문 비교는 output/ordinance_texts.csv(texts.py)에 그 구 현행 조례의 본문이 80% 이상 있을 때만 한다.
-나머지 구는 이름만 비교한다(비교 방법 칸에 표시).
+본문은 output/ordinance_texts.csv(texts.py가 body_links_needed()의 링크만 받는다).
 
 Usage: python3 gaps.py [--outdir ../output]   → output/ordinance_gaps.csv (구별 판정 한 줄씩)
 """
@@ -37,14 +39,21 @@ TAILS = ["설치및운영", "설치ㆍ운영", "설치운영", "운영및지원"
          "활성화", "기본", "지원", "운영", "설치", "진흥", "육성", "촉진", "증진", "관리", "및", "등", "의"]
 METHOD_LINE = ("판정 방법: 최근 30일에 제정된 조례를 각 구의 현행 조례 목록(자치법규정보시스템)과 견준다. "
                "이름이 같으면 정확, 꼬리말('에 관한'·'지원'·'운영' 등)을 떼고 같으면 비슷으로 본다. "
-               "본문을 받아 둔 구는 제1조 목적과 조 제목까지 견주어, 이름이 달라도 내용이 많이 겹치면 내용 겹침, "
-               "어느 정도 겹치면 확인 필요로 표시하고 그 구의 조례 이름을 함께 적는다. "
-               "본문을 아직 받지 못한 구는 이름만 견주므로, 없음이어도 다른 이름으로 같은 조례가 있을 수 있다.")
-SIM_SAME, SIM_CHECK, COVER = 0.5, 0.3, 0.8
+               "그 밖에 제목이 닮은 조례가 있으면 그 조례만 본문(제1조 목적과 조 제목)을 열어 견주어, "
+               "내용이 많이 겹치면 내용 겹침, 어느 정도 겹치거나 본문을 아직 열지 못했으면 확인 필요로 표시하고 그 구의 조례 이름을 함께 적는다. "
+               "제목이 닮은 조례가 없으면 없음이다.")
+TITLE_CAND, TITLE_MAX = 0.25, 3          # 제목 유사도가 이 이상인 조례만, 많아야 셋까지 본문을 연다
+SIM_SAME, SIM_CHECK = 0.5, 0.3           # 본문 유사도: 내용 겹침 / 확인 필요
 
 GU_WORD_RE = re.compile(r"서울특별시|[가-힣]{1,3}구(?=\s|의|민|청|$)")
 BOIL_RE = re.compile(r"이 조례는|목적으로 한다|필요한 사항을 규정함|규정함으로써|으로써|함을|에 관한|에 따른|및|등|조례|목적|정의|"
                      r"위하여|이바지|지원|운영|관리|설치|사항|필요한|규정|이하|라 한다|구청장|구민")
+TITLE_STOP_RE = re.compile(r"조례|에관한|등에관한|에대한|및|등|의|지원|운영|설치|관리|조성|진흥|활성화|육성|기본|촉진|증진|위한|구민|서울특별시")
+
+
+def _title_bigrams(name):
+    s = TITLE_STOP_RE.sub("", re.sub(r"[^가-힣A-Za-z0-9]", "", name))
+    return collections.Counter(s[i:i + 2] for i in range(len(s) - 1))
 
 
 def _bigrams(r):
@@ -57,72 +66,75 @@ def _bigrams(r):
     return c
 
 
-KW_STOP = set("조례 관한 대한 지원 운영 관리 설치 조성 진흥 활성화 예방 구민 주민 소속 공무원 기본 특례 선정 수여 지정 "
-              "처리 창출 육성 사업 센터 시설 교육 구의회 안전관리 설립 청소년 장애인 어르신 자문단 위원회 협의회 지원단 "
-              "운영위원회 재단 행사".split())
+def _tfidf(bag, idf, n):
+    v = {k: (1 + math.log(c)) * idf.get(k, math.log(n + 1)) for k, c in bag.items()}
+    s = math.sqrt(sum(x * x for x in v.values())) or 1
+    return {k: x / s for k, x in v.items()}
 
 
-def _keywords(name):
-    out = []
-    for w in re.split(r"[\sㆍ·()]+", re.sub(r"\(.*?\)", " ", name)):
-        w = re.sub(r"(에|의|을|를|에서|으로)$", "", w)
-        if len(w) >= 3 and w not in KW_STOP:
-            out.append(w)
-    return out
+def _cos(a, b):
+    return sum(a.get(k, 0) * w for k, w in b.items())
 
 
-class ContentIndex:
-    """구별 현행 조례 본문으로 만든 글자 두 개 묶음(bigram) TF-IDF 색인."""
+class TitleIndex:
+    """구별 현행 조례 제목. 새 조례와 제목이 닮은 조례를 고른다(본문을 열 후보)."""
 
-    def __init__(self, text_rows, current_rows):
-        ok = [r for r in text_rows if r.get("상태") == "성공"]
-        self.by_link = {r["링크"]: r for r in ok}
-        cur_links = {}
-        for r in current_rows:
-            if r.get("법규구분") == "조례":
-                cur_links.setdefault(r["구"], set()).add(r.get("링크", ""))
-        self.gu, self.clauses = {}, {}
-        for gu, links in cur_links.items():
-            docs = [self.by_link[l] for l in links if l in self.by_link]
-            if not links or len(docs) / len(links) < COVER:
-                continue
-            bags = [_bigrams(d) for d in docs]
-            df = collections.Counter()
-            for b in bags:
-                df.update(set(b))
-            n = len(bags)
-            idf = {k: math.log((n + 1) / (v + 1)) for k, v in df.items()}
-            self.gu[gu] = (idf, n, [(d["조례명"], self._vec(b, idf, n)) for d, b in zip(docs, bags)])
-            self.clauses[gu] = [(d["조례명"], c.strip()) for d in docs for c in d.get("조 제목", "").split("·") if c.strip()]
+    def __init__(self, current_rows):
+        rows = [r for r in current_rows if r.get("법규구분") == "조례"]
+        df = collections.Counter()
+        for r in rows:
+            df.update(set(_title_bigrams(r["조례명(정규화)"])))
+        self.n = len(rows) or 1
+        self.idf = {k: math.log((self.n + 1) / (v + 1)) for k, v in df.items()}
+        self.gu = {}
+        for r in rows:
+            self.gu.setdefault(r["구"], []).append(
+                (r["조례명(정규화)"], r.get("링크", ""), _tfidf(_title_bigrams(r["조례명(정규화)"]), self.idf, self.n)))
 
-    @staticmethod
-    def _vec(bag, idf, n):
-        v = {k: (1 + math.log(c)) * idf.get(k, math.log(n + 1)) for k, c in bag.items()}
-        s = math.sqrt(sum(x * x for x in v.values())) or 1
-        return {k: x / s for k, x in v.items()}
+    def candidates(self, name, gu):
+        v = _tfidf(_title_bigrams(name), self.idf, self.n)
+        sc = sorted(((_cos(v, d), nm, link) for nm, link, d in self.gu.get(gu, [])), reverse=True)
+        return [c for c in sc[:TITLE_MAX] if c[0] >= TITLE_CAND]
 
-    def related(self, new_name, gu):
-        """이름이 다른 조례 안에 새 조례의 핵심어가 조 제목으로 들어 있는 것. 예: 지능정보화 기본 조례의
-        '지능정보서비스 과의존의 예방 및 해소' 조. 핵심어는 세 글자 이상, 한 단어로 쓰인 것만, 한두 조례에만 나오는 것만."""
-        out = []
-        for k in _keywords(new_name):
-            pat = re.compile(r"(?<![가-힣])" + re.escape(k))
-            m = [(n, c) for n, c in self.clauses.get(gu, []) if pat.search(c) and k not in n]
-            if 1 <= len({n for n, _ in m}) <= 2:
-                out += [f"{n} 중 '{c}' 조" for n, c in m if f"{n} 중 '{c}' 조" not in out]
-        return out[:3]
 
-    def covers(self, gu):
-        return gu in self.gu
+class BodyIndex:
+    """받아 둔 본문(output/ordinance_texts.csv). 후보 조례와 새 조례의 본문을 견준다."""
 
-    def closest(self, link, gu):
-        """(유사도, 조례명) 가장 가까운 것 하나. 새 조례 본문이 없으면 None."""
-        r = self.by_link.get(link)
-        if not r or gu not in self.gu:
+    def __init__(self, text_rows):
+        self.by_link = {r["링크"]: r for r in text_rows if r.get("상태") == "성공"}
+        bags = [_bigrams(r) for r in self.by_link.values()]
+        df = collections.Counter()
+        for b in bags:
+            df.update(set(b))
+        self.n = len(bags) or 1
+        self.idf = {k: math.log((self.n + 1) / (v + 1)) for k, v in df.items()}
+
+    def sim(self, link_a, link_b):
+        a, b = self.by_link.get(link_a), self.by_link.get(link_b)
+        if not a or not b:
             return None
-        idf, n, vecs = self.gu[gu]
-        v = self._vec(_bigrams(r), idf, n)
-        return max(((sum(v.get(k, 0) * w for k, w in g.items()), nm) for nm, g in vecs), default=None)
+        return _cos(_tfidf(_bigrams(a), self.idf, self.n), _tfidf(_bigrams(b), self.idf, self.n))
+
+
+def body_links_needed(ordinance_rows, current_rows):
+    """본문을 받아야 할 링크: 새 조례 전부 + 구마다 제목이 닮은 후보 조례. texts.py가 쓴다."""
+    ti = TitleIndex(current_rows)
+    exact = {}
+    for r in current_rows:
+        if r.get("법규구분") == "조례":
+            exact.setdefault(r["구"], set()).add(nospace(r["조례명(정규화)"]))
+    out = []
+    for r in ordinance_rows:
+        if r.get("제개정구분") != "제정":
+            continue
+        out.append((r.get("원문링크", ""), r["구"], r["조례명(정규화)"]))
+        k = nospace(r["조례명(정규화)"])
+        for gu in GU_ORDER:
+            if gu == r["구"] or k in exact.get(gu, ()):
+                continue
+            for _, nm, link in ti.candidates(r["조례명(정규화)"], gu):
+                out.append((link, gu, nm))
+    return [t for t in dict.fromkeys(out) if t[0]]
 
 
 def loose_key(name):
@@ -162,7 +174,7 @@ def compute(ordinance_rows, current_rows, current_status, text_rows=()):
     per_gu_rows: flat rows for CSV.
     판정[gu] = (판정, 그 구의 조례명, 비교 방법, 유사도)
     """
-    idx = ContentIndex(text_rows, current_rows)
+    ti, bi = TitleIndex(current_rows), BodyIndex(text_rows)
     have_list = {s["구"] for s in current_status if s.get("수집일")}
     exact, loose = {}, {}
     for r in current_rows:
@@ -188,9 +200,8 @@ def compute(ordinance_rows, current_rows, current_status, text_rows=()):
     groups, flat = [], []
     for k, g in new.items():
         lk = loose_key(g["조례명"])
-        verdict, related = {}, {}
+        verdict = {}
         for gu in GU_ORDER:
-            how = "이름·내용" if idx.covers(gu) and g["링크"] in idx.by_link else "이름"
             if gu in g["만든 구"]:
                 verdict[gu] = ("만든 구", "", "", "")
                 continue
@@ -198,23 +209,28 @@ def compute(ordinance_rows, current_rows, current_status, text_rows=()):
                 verdict[gu] = ("목록 없음", "", "", "")
                 continue
             if k in exact.get(gu, ()):
-                verdict[gu] = ("정확", "", how, "")
+                verdict[gu] = ("정확", "", "이름", "")
                 continue
-            near = idx.closest(g["링크"], gu) if how == "이름·내용" else None
-            sc = f"{near[0]:.2f}" if near else ""
             if lk in loose.get(gu, {}):
-                verdict[gu] = ("비슷", loose[gu][lk], how, sc)
-            elif near and near[0] >= SIM_SAME:
-                verdict[gu] = ("내용 겹침", near[1], how, sc)
-            elif near and near[0] >= SIM_CHECK:
-                verdict[gu] = ("확인 필요", near[1], how, sc)
+                verdict[gu] = ("비슷", loose[gu][lk], "이름", "")
+                continue
+            cands = ti.candidates(g["조례명"], gu)
+            if not cands:
+                verdict[gu] = ("없음", "", "제목", "")
+                continue
+            checked = [(bi.sim(g["링크"], link), nm) for _, nm, link in cands]
+            seen = [(sc, nm) for sc, nm in checked if sc is not None]
+            best = max(seen, default=None)
+            if best and best[0] >= SIM_SAME:
+                verdict[gu] = ("내용 겹침", best[1], "제목·본문", f"{best[0]:.2f}")
+            elif best and best[0] >= SIM_CHECK:
+                verdict[gu] = ("확인 필요", best[1], "제목·본문", f"{best[0]:.2f}")
+            elif len(seen) < len(checked):
+                nm = next(nm for sc, nm in checked if sc is None)
+                verdict[gu] = ("확인 필요", nm, "제목(본문 못 엶)", "")
             else:
-                verdict[gu] = ("없음", near[1] if near else "", how, sc)
-            if how == "이름·내용" and verdict[gu][0] in ("없음", "확인 필요"):
-                rel = idx.related(g["조례명"], gu)
-                if rel:
-                    related[gu] = rel
-        g = dict(g, 만든구=", ".join(sorted(g["만든 구"], key=GU_ORDER.index)), 판정=verdict, 관련=related)
+                verdict[gu] = ("없음", best[1], "제목·본문", f"{best[0]:.2f}")
+        g = dict(g, 만든구=", ".join(sorted(g["만든 구"], key=GU_ORDER.index)), 판정=verdict)
         g["정확"] = [gu for gu in GU_ORDER if verdict[gu][0] == "정확"]
         g["비슷"] = [(gu, verdict[gu][1]) for gu in GU_ORDER if verdict[gu][0] in ("비슷", "내용 겹침")]
         g["확인 필요"] = [(gu, verdict[gu][1]) for gu in GU_ORDER if verdict[gu][0] == "확인 필요"]
@@ -224,13 +240,12 @@ def compute(ordinance_rows, current_rows, current_status, text_rows=()):
         for gu in GU_ORDER:
             flat.append({"조례명(정규화)": g["조례명"], "만든 구": g["만든구"], "공포일": g["공포일"],
                          "구": gu, "판정": verdict[gu][0], "비슷한 조례명": verdict[gu][1],
-                         "비교 방법": verdict[gu][2], "내용 유사도": verdict[gu][3],
-                         "관련 조문": " / ".join(related.get(gu, [])), "원문링크": g["링크"]})
+                         "비교 방법": verdict[gu][2], "내용 유사도": verdict[gu][3], "원문링크": g["링크"]})
     groups.sort(key=lambda g: g["공포일"], reverse=True)
     return groups, flat
 
 
-FLAT_COLS = ["조례명(정규화)", "만든 구", "공포일", "구", "판정", "비슷한 조례명", "비교 방법", "내용 유사도", "관련 조문", "원문링크"]
+FLAT_COLS = ["조례명(정규화)", "만든 구", "공포일", "구", "판정", "비슷한 조례명", "비교 방법", "내용 유사도", "원문링크"]
 
 
 def main():

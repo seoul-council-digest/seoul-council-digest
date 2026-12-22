@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """조례 본문의 앞부분(제1조 목적, 제2조 정의, 조 제목들)을 받아 둔다.
 
-이름만으로는 같은 일을 하는 조례를 알아보지 못한다(예: 양천구 '폐의약품의 처리에 관한 조례'와
-강동구 '불용의약품 등의 관리에 관한 조례'). gaps.py가 이 본문으로 내용을 견준다.
+gaps.py는 먼저 제목으로 견주고, 제목이 닮은 조례가 있을 때만 본문을 견준다
+(예: 양천구 '폐의약품의 처리에 관한 조례'와 강동구 '불용의약품 등의 관리에 관한 조례').
+그래서 현행 조례를 통째로 받지 않고, 본문이 필요한 것만 받는다.
 
-받는 곳
-    현행 목록(output/current_ordinances.csv)의 조례: ELIS selectAlrBdtOne 페이지
+받는 것 (gaps.body_links_needed)
     최근 30일 새 조례(output/ordinances_<날짜>.csv): ELIS 또는 law.go.kr ordinInfoR.do
+    구마다 그 새 조례와 제목이 닮은 현행 조례 몇 개(output/current_ordinances.csv): ELIS
 캐시: output/ordinance_texts.csv (키 = 링크). 링크가 같으면 다시 받지 않는다.
     ELIS 링크에는 연혁 번호(histNo)가 들어 있어 개정되면 링크가 바뀌고 새로 받는다.
 
 Usage:
-    python3 texts.py [--only 강동구] [--limit 2000] [--new-only]
-        --only     현행 목록에서 이 구들만 받는다(쉼표로 여럿)
+    python3 texts.py [--only 강동구] [--limit 300]
+        --only     제목이 닮은 후보는 이 구들 것만 받는다(쉼표로 여럿. 새 조례는 늘 받는다)
         --limit    이번 실행에서 새로 받을 최대 건수(나머지는 다음 실행)
-        --new-only 최근 30일 새 조례만 받는다
 """
 import argparse
 import csv
@@ -28,7 +28,8 @@ import time
 import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from collect import GU_ORDER  # noqa: E402
+from collect import GU_ORDER  # noqa: E402,F401
+from gaps import body_links_needed  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(os.path.dirname(HERE), "output")
@@ -119,21 +120,16 @@ def main():
     ap.add_argument("--outdir", default=OUT_DIR)
     ap.add_argument("--only", default="")
     ap.add_argument("--limit", type=int, default=100000)
-    ap.add_argument("--new-only", action="store_true")
     a = ap.parse_args()
     only = {x.strip() for x in a.only.split(",") if x.strip()}
     path = os.path.join(a.outdir, "ordinance_texts.csv")
     cache = {r["링크"]: r for r in read_csv(path)}
 
-    todo = []
-    for r in read_csv(latest(a.outdir, "ordinances")):          # 새 조례가 먼저
-        if r.get("제개정구분") == "제정" and r.get("원문링크"):
-            todo.append((r["원문링크"], r["구"], r["조례명(정규화)"]))
-    if not a.new_only:
-        cur = [r for r in read_csv(os.path.join(a.outdir, "current_ordinances.csv"))
-               if r.get("법규구분") == "조례" and r.get("링크") and (not only or r["구"] in only)]
-        cur.sort(key=lambda r: GU_ORDER.index(r["구"]) if r["구"] in GU_ORDER else 99)
-        todo += [(r["링크"], r["구"], r["조례명(정규화)"]) for r in cur]
+    new = read_csv(latest(a.outdir, "ordinances"))
+    cur = read_csv(os.path.join(a.outdir, "current_ordinances.csv"))
+    new_links = {r.get("원문링크") for r in new}
+    todo = [t for t in body_links_needed(new, cur)          # 새 조례가 먼저, 이어서 제목이 닮은 후보
+            if t[0] in new_links or not only or t[1] in only]
     todo = [t for t in dict.fromkeys(todo) if t[0] not in cache or cache[t[0]].get("상태") != "성공"]
     log(f"to fetch: {len(todo)} (limit {a.limit}), cached {len(cache)}")
 
