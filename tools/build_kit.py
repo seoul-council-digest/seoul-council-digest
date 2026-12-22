@@ -69,25 +69,51 @@ def parse(md):
 
 
 CSS = """
-:root{--b:#1E3A8A}
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+:root{--ink:#16181d;--sub:#5b6270;--line:#e4e6eb;--bg:#f3f4f6;--card:#fff;--acc:#0f766e;--acc-d:#0b5a54;--acc-l:#e6f3f1;--warn:#b42318;--ok:#15803d}
 *{box-sizing:border-box}
-body{font-family:-apple-system,'Apple SD Gothic Neo','Pretendard',sans-serif;margin:0;color:#111;background:#f6f7f9;line-height:1.6;font-size:17px}
-main{max-width:760px;margin:0 auto;padding:16px}
-h1{font-size:26px;margin:8px 0 4px}
-h2{font-size:22px;margin:36px 0 8px;padding-top:8px;border-top:2px solid #dde1e7}
-h3{font-size:18px;margin:20px 0 6px}
-.note{color:#555;font-size:15px}
-.pick{position:sticky;top:0;background:#fff;border:1px solid #dde1e7;border-radius:12px;padding:12px;margin:12px 0;z-index:2}
-select{font-size:20px;padding:8px 10px;border-radius:8px;width:100%}
-pre{white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;background:#fff;border:1px solid #dde1e7;border-radius:10px;padding:12px;font:15px/1.6 -apple-system,'Apple SD Gothic Neo',sans-serif;margin:6px 0}
-button.c{font-size:18px;padding:10px 18px;border:0;border-radius:10px;background:var(--b);color:#fff;width:100%}
-button.c.ok{background:#166534}
-a.dl{display:block;font-size:18px;padding:12px;border-radius:10px;background:#fff;border:1px solid var(--b);color:var(--b);text-decoration:none;margin:8px 0;text-align:center}
-a.dl.main{background:var(--b);color:#fff}
-.frames{display:flex;gap:8px}
-.frames figure{margin:0;flex:1;text-align:center;font-size:14px}
-.frames img{width:100%;border:1px solid #dde1e7;border-radius:6px}
-nav a{margin-right:10px}\nsummary{margin:10px 0;cursor:pointer}\nbutton.c.need{background:#b00020}
+html{scroll-behavior:smooth;scroll-padding-top:132px}
+body{font-family:'Pretendard',-apple-system,'Apple SD Gothic Neo',sans-serif;margin:0;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px;-webkit-text-size-adjust:100%;word-break:keep-all}
+a{color:var(--acc)}
+header.top{background:var(--ink);color:#fff;padding:22px 20px 26px}
+header.top nav{display:flex;gap:16px;font-size:14px;margin-bottom:18px}
+header.top nav a{color:#c9ced8;text-decoration:none}
+header.top h1{font-size:28px;line-height:1.3;margin:0 0 8px;font-weight:800;letter-spacing:-.02em}
+header.top p{margin:0;color:#c9ced8;font-size:15px}
+.wrap{max-width:720px;margin:0 auto}
+.bar{position:sticky;top:0;z-index:5;background:rgba(243,244,246,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.pick{padding:12px 16px 8px}
+.pick select{appearance:none;-webkit-appearance:none;width:100%;font:600 18px 'Pretendard',sans-serif;color:var(--ink);padding:12px 44px 12px 14px;border:1.5px solid var(--ink);border-radius:12px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%2316181d' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 16px center}
+.pick select.set{border-color:var(--acc);background-color:var(--acc-l)}
+#guwarn{margin:6px 2px 0;font-size:14px;color:var(--warn)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 16px 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;font-size:14px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;text-decoration:none}
+main{padding:8px 16px 48px}
+section.sec{margin-top:28px}
+section.sec>h2{font-size:22px;font-weight:800;margin:0 0 4px;letter-spacing:-.01em}
+section.sec>p.lead{margin:0 0 12px;color:var(--sub);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.card h3{font-size:18px;font-weight:700;margin:0 0 4px}
+.card .note{margin:0 0 10px}
+.note{color:var(--sub);font-size:15px}
+.box{position:relative}
+pre{white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;background:#f8f9fb;border:1px solid var(--line);border-radius:12px;padding:14px;font:15px/1.65 'Pretendard',-apple-system,sans-serif;margin:0;color:#2a2e36}
+.box.fold pre{max-height:9.6em;overflow:hidden}
+.box.fold::after{content:'';position:absolute;left:1px;right:1px;bottom:1px;height:3.2em;border-radius:0 0 12px 12px;background:linear-gradient(rgba(248,249,251,0),#f8f9fb);pointer-events:none}
+button.more{display:block;margin:6px 0 0;background:none;border:0;color:var(--sub);font:600 14px 'Pretendard',sans-serif;padding:4px 0;cursor:pointer}
+button.c{display:block;width:100%;margin-top:10px;font:700 17px 'Pretendard',sans-serif;padding:14px;border:0;border-radius:12px;background:var(--acc);color:#fff;cursor:pointer}
+button.c:active{background:var(--acc-d)}
+button.c.ok{background:var(--ok)}
+button.c.need{background:var(--warn)}
+a.dl{display:block;font:600 17px 'Pretendard',sans-serif;padding:14px;border-radius:12px;background:#fff;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;margin:10px 0 0;text-align:center}
+a.dl.main{background:var(--ink);color:#fff}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--sub);font-size:15px;padding:4px 0}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.frames figure{margin:0;text-align:center;font-size:13px;color:var(--sub)}
+.frames img{width:100%;border:1px solid var(--line);border-radius:8px;display:block;margin-bottom:4px}
+footer{max-width:720px;margin:0 auto;padding:0 16px 40px;color:var(--sub);font-size:14px}
 """
 
 JS = r"""
@@ -116,7 +142,17 @@ function fill(t){
 function render(){
   document.querySelectorAll('pre[data-raw]').forEach(p => { p.textContent = fill(p.dataset.raw); });
   document.getElementById('guwarn').style.display = sel.value ? 'none' : 'block';
+  sel.classList.toggle('set', !!sel.value);
 }
+document.querySelectorAll('.box').forEach(bx => {
+  const pre = bx.querySelector('pre');
+  const btn = bx.nextElementSibling;
+  if (pre.scrollHeight <= pre.clientHeight + 8) { bx.classList.remove('fold'); btn.remove(); return; }
+  btn.addEventListener('click', () => {
+    const open = bx.classList.toggle('fold');
+    btn.textContent = open ? '전체 보기' : '접기';
+  });
+});
 sel.addEventListener('change', () => { localStorage.setItem('gu', sel.value); syncUrl(); render(); });
 document.querySelectorAll('button.c').forEach(b => b.addEventListener('click', async () => {
   const p = document.getElementById(b.dataset.for);
@@ -171,9 +207,9 @@ def main():
     practice = ""
     if a.practice and os.path.exists(a.practice):
         shutil.copy(a.practice, os.path.join(img_dir, "practice_outline.png"))
-        practice = ('<h3>연습용 행사 개요서</h3><p class="note">자기 행사 개요서가 없으면 이 그림을 길게 눌러 사진에 저장하고 씁니다. '
+        practice = ('<div class="card"><h3>연습용 행사 개요서</h3><p class="note">자기 행사 개요서가 없으면 이 그림을 길게 눌러 사진에 저장하고 씁니다. '
                     '사진은 휴대폰에 있는 행사 사진 아무것이나 씁니다.</p>'
-                    '<a class="dl" href="img/practice_outline.png" download>연습용 개요서 받기</a>')
+                    '<a class="dl" href="img/practice_outline.png" download>연습용 개요서 받기</a></div>')
 
     writing = ""
     if a.writing:
@@ -181,9 +217,9 @@ def main():
             sys.exit(f"글 다듬기 규칙 파일이 없습니다: {a.writing}")
         wname = os.path.basename(a.writing)
         shutil.copy(a.writing, os.path.join(files_dir, wname))
-        writing = (f'<h3>글 다듬기 규칙 파일</h3><p class="note">글 다듬기 프로젝트의 프로젝트 파일에 올립니다. '
+        writing = (f'<div class="card"><h3>글 다듬기 규칙 파일</h3><p class="note">글 다듬기 프로젝트의 프로젝트 파일에 올립니다. '
                    f'AI가 쓴 글에 자주 나오는 패턴 22가지와 고치는 법이 들어 있습니다.</p>'
-                   f'<a class="dl main" href="files/{e(wname)}" download>{e(wname)} 받기</a>')
+                   f'<a class="dl main" href="files/{e(wname)}" download>{e(wname)} 받기</a></div>')
 
     sections = parse(a.md)
     if not sections:
@@ -193,9 +229,9 @@ def main():
     for s in sections:
         sid = f"s{s['no']}"
         toc.append(f'<a href="#{sid}">{s["no"]}. {e(s["title"])}</a>')
-        part = [f'<h2 id="{sid}">{s["no"]}. {e(s["title"])}</h2>']
+        part = [f'<section class="sec" id="{sid}"><h2>{s["no"]}. {e(s["title"])}</h2>']
         if s["no"] == 1:
-            part.append(f"""<h3>웹자보 키트</h3>
+            part.append(f"""<div class="card"><h3>웹자보 키트</h3>
 <p class="note">자보 프로젝트에 올릴 묶음 파일 하나입니다. 받은 webjabo-kit.zip을 풀지 말고 그대로 프로젝트 파일에 올립니다.</p>
 <a class="dl main" href="files/webjabo-kit.zip" download>웹자보 키트 받기 (webjabo-kit.zip)</a>
 <details><summary class="note">묶음이 올라가지 않으면 파일 넷을 따로 받습니다</summary>
@@ -207,7 +243,7 @@ def main():
 <p class="note">글꼴은 Pretendard(SIL 오픈 폰트 라이선스)입니다. <a href="files/{e(os.path.basename(LICENSE))}">라이선스 전문</a></p>
 <div class="frames"><figure><img src="img/frame_A.png" alt="A 활동 보고 틀"><figcaption>A 활동 보고</figcaption></figure>
 <figure><img src="img/frame_B.png" alt="B 행사 안내 틀"><figcaption>B 행사 안내</figcaption></figure>
-<figure><img src="img/frame_C.png" alt="C 성과 숫자 틀"><figcaption>C 성과 숫자</figcaption></figure></div>
+<figure><img src="img/frame_C.png" alt="C 성과 숫자 틀"><figcaption>C 성과 숫자</figcaption></figure></div></div>
 {practice}""")
         if s["no"] == 8 and writing:
             part.append(writing)
@@ -225,11 +261,12 @@ def main():
             else:
                 num = f'{s["no"]}-{k}'
             head, _, rest = label.partition(". ")
-            part.append(f'<h3>{e(num)} · {e(head)}</h3>')
+            part.append(f'<div class="card"><h3>{e(num)} · {e(head)}</h3>')
             if rest:
                 part.append(f'<p class="note">{e(rest)}</p>')
-            part.append(f'<pre id="{pid}" data-raw="{e(it["text"])}">{e(it["text"])}</pre>')
-            part.append(f'<button class="c" data-for="{pid}">복사</button>')
+            part.append(f'<div class="box fold"><pre id="{pid}" data-raw="{e(it["text"])}">{e(it["text"])}</pre></div><button class="more" type="button">전체 보기</button>')
+            part.append(f'<button class="c" data-for="{pid}">복사</button></div>')
+        part.append('</section>')
         body.append("\n".join(part))
 
     options = "".join(f'<option value="{gu}">{gu}</option>' for gu in GU_ORDER)
@@ -237,17 +274,19 @@ def main():
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>휴대폰 하나로 끝내는 의정활동 · 강의 자료</title>
-<style>{CSS}</style></head><body><main>
-<nav class="note"><a href="../index.html">처음으로</a><a href="../speeches.html">5분 자유발언</a><a href="../ordinances.html">조례</a></nav>
-<h1>강의 자료</h1>
-<p>휴대폰 하나로 끝내는 의정활동 · ChatGPT로 만드는 나만의 자동화 비서. 강의가 끝나도 이 쪽은 그대로 있습니다. 프로젝트를 지웠거나 휴대폰을 바꿨으면 여기서 다시 복사합니다.</p>
-<div class="pick"><label for="gu"><b>우리 구 고르기</b></label>
+<meta name="theme-color" content="#16181d">
+<style>{CSS}</style></head><body>
+<header class="top"><div class="wrap"><nav><a href="../index.html">처음으로</a><a href="../speeches.html">5분 자유발언</a><a href="../ordinances.html">조례</a></nav>
+<h1>휴대폰 하나로 끝내는<br>의정활동</h1>
+<p>ChatGPT에 붙여 넣을 문구와 파일을 모아 둔 곳입니다. 프로젝트를 지웠거나 휴대폰을 바꿨으면 여기서 다시 복사합니다.</p></div></header>
+<div class="bar"><div class="wrap"><div class="pick"><label for="gu" class="note" style="display:block;margin:0 2px 6px;font-weight:600;color:var(--ink)">우리 구</label>
 <select id="gu"><option value="">구를 고르세요</option>{options}</select>
-<p id="guwarn" class="note" style="color:#b00020">구를 고르면 문구 속 [○○구]와 주소가 우리 구로 바뀝니다.</p></div>
-<p class="note">{" · ".join(toc)}</p>
+<p id="guwarn">구를 고르면 문구 속 [○○구]와 주소가 우리 구로 바뀝니다.</p></div>
+<nav class="chips">{"".join(toc)}</nav></div></div>
+<main class="wrap">
 {"".join(body)}
-<p class="note" style="margin-top:40px">문구는 ChatGPT가 표에 없는 내용을 지어내지 않게 만들었습니다. 그래도 답에 붙은 원문 링크를 열어 확인한 뒤 씁니다.</p>
 </main>
+<footer>문구는 ChatGPT가 표에 없는 내용을 지어내지 않게 만들었습니다. 그래도 답에 붙은 원문 링크를 열어 확인한 뒤 씁니다.</footer>
 <script>{JS.replace("%SLUG%", json.dumps(SLUG, ensure_ascii=False))}</script>
 </body></html>
 """
