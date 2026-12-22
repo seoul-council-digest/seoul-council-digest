@@ -214,7 +214,7 @@ def main():
     ap.add_argument("--practice", default=None)
     ap.add_argument("--refs", default=None)
     ap.add_argument("--skip", default="")
-    ap.add_argument("--order", default="0,8,1,2,7", help="절 순서(지침 문구 번호). 교안 순서와 맞춘다")
+    ap.add_argument("--order", default="9,0,8,1,2,7", help="절 순서(지침 문구 번호). 교안 순서와 맞춘다")
     ap.add_argument("--default-gu", default="강동구", help="처음 열 때 골라 둘 구(주소에 gu가 없고 저장된 구도 없을 때)")
     ap.add_argument("--writing", default=None, help="글 다듬기 규칙.txt 경로 (8번 절에 내려받기 단추)")
     a = ap.parse_args()
