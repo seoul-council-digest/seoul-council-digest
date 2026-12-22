@@ -141,7 +141,12 @@ def main():
     s.headers.update({"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9"})
     today = time.strftime("%Y-%m-%d")
     got = fail = 0
+    streak = {"elis": 0, "law": 0}
+    blocked = set()   # 연달아 실패한 사이트(GitHub Actions에서는 ELIS가 막힌다). 이번 실행에서는 더 묻지 않는다
     for n, (link, gu, name) in enumerate(todo[: a.limit], 1):
+        host = "elis" if "elis.go.kr" in link else "law"
+        if host in blocked:
+            continue
         time.sleep(SLEEP)
         try:
             r = s.get(fetch_url(link), timeout=60)
@@ -151,10 +156,17 @@ def main():
         except Exception as e:  # noqa: BLE001
             purpose = define = titles = ""
             st = "실패: " + str(e)[:80]
+        if st.startswith("실패"):
+            fail += 1
+            streak[host] += 1
+            if streak[host] >= 8:
+                blocked.add(host)
+                log(f"{host} 연속 {streak[host]}번 실패, 이번 실행에서는 그만 받는다")
+            continue   # 실패는 캐시에 남기지 않는다(다음 실행에서 다시 받는다)
+        streak[host] = 0
         cache[link] = {"링크": link, "구": gu, "조례명": name, "목적": purpose, "정의": define,
                        "조 제목": titles, "받은 날": today, "상태": st}
         got += st == "성공"
-        fail += st != "성공"
         if n % 50 == 0:
             write_csv(path, list(cache.values()))
             log(f"{n}/{min(len(todo), a.limit)} ok {got} fail {fail}")
