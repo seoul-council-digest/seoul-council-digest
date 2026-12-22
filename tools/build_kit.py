@@ -2,13 +2,15 @@
 
 입력
   --md   지침 문구.md (볼트의 강의 프로젝트 폴더). ## 0. ~ ## 7. 절 안의 ``` 문구 상자를 모두 뽑는다.
-  --kit  웹자보 키트 폴더 (compose.py, 자보 규칙.txt, 글꼴/, 틀 미리보기/)
+  --kit  웹자보 레퍼런스 키트 폴더 (webjabo-kit.zip)
+  --refs 상황별 모아보기 그림 폴더 (refcat_1.jpg ~ refcat_7.jpg, 선택)
+  --skip 자료 쪽에서 뺄 절 번호(쉼표로 여럿, 예: 3)
   --practice  연습용 개요서 그림(선택)
 
 출력
   docs/kit/index.html            구 고르기 + 복사 버튼 + 키트 내려받기
-  docs/kit/files/                키트 파일 넷 + 글꼴 라이선스 + webjabo-kit.zip
-  docs/kit/img/                  틀 미리보기 세 장, 연습용 개요서
+  docs/kit/files/                webjabo-kit.zip, 글 다듬기 규칙.txt
+  docs/kit/img/                  상황별 모아보기 일곱 장(작게 줄임), 연습용 개요서
 
 문구 속 [○○구]·{구 주소}·{표 주소}는 쪽을 연 휴대폰에서 자바스크립트가 바꾼다.
 표 주소는 이 쪽 주소의 한 단계 위 폴더다. 그래서 저장소 이름이 정해지지 않아도 그대로 돈다.
@@ -28,9 +30,35 @@ from build_site import SLUG  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, "ordinances"))
 from collect import GU_ORDER  # noqa: E402
 
-KIT_FILES = ["compose.py", "자보 규칙.txt", "글꼴/Pretendard-Bold.ttf", "글꼴/Pretendard-Black.ttf"]
-LICENSE = "글꼴/Pretendard 라이선스 (OFL).txt"
+KIT_ZIP = "webjabo-kit.zip"
+SITUATIONS = ["행사 안내", "활동 보고", "예산·성과", "발언·질의", "의정 모음", "인사", "정책 알림"]
 e = html.escape
+DAY_TITLES = [("월요일", "월요일 알림 문구"), ("수요일", "수요일 알림 문구"), ("매월", "매월 알림 문구"), ("매일", "매일 알림 문구")]
+
+
+def card_title(label):
+    """지침 문구.md의 라벨을 교안에서 부르는 이름으로 바꾼다. (제목, 설명)
+    교안은 번호 없이 '웹자보 칸의 지침', '조례 동향 칸의 월요일 알림 문구'처럼 부른다."""
+    label = re.sub(r"^\d+-\d+\.\s*", "", label)
+    head, _, rest = label.partition(". ")
+    sub = ""
+    if " · " in head:
+        sub, head = head.split(" · ", 1)
+    if "예약 작업" in head or "예약 문구" in head:
+        when = head.split(":", 1)[1].strip() if ":" in head else ""
+        title = next((t for k, t in DAY_TITLES if k in when), "알림 문구")
+        note = (f"{when}에 오도록 이 문구를 한 번 보냅니다. " if when else "") + rest
+        return (f"{sub} {title}".strip(), note.strip())
+    if head.startswith("프로젝트 지침"):
+        title = "지침" if not sub else sub.replace(" 프로젝트", "") + " 지침"
+        return (title, rest)
+    m = re.match(r"^(.*?)\s*\((.*)\)$", head)
+    if m:
+        head, paren = m.group(1), m.group(2)
+        rest = (paren + ". " + rest).strip(". ") if rest else paren
+    if sub:
+        return (sub, (head + ". " + rest).strip(". ") if rest else head)
+    return (head, rest)
 
 
 def parse(md):
@@ -110,7 +138,7 @@ a.dl{display:block;font:600 17px 'Pretendard',sans-serif;padding:14px;border-rad
 a.dl.main{background:var(--ink);color:#fff}
 details{margin-top:10px}
 summary{cursor:pointer;color:var(--sub);font-size:15px;padding:4px 0}
-.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.frames{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
 .frames figure{margin:0;text-align:center;font-size:13px;color:var(--sub)}
 .frames img{width:100%;border:1px solid var(--line);border-radius:8px;display:block;margin-bottom:4px}
 footer{max-width:720px;margin:0 auto;padding:0 16px 40px;color:var(--sub);font-size:14px}
@@ -183,6 +211,8 @@ def main():
     ap.add_argument("--md", required=True)
     ap.add_argument("--kit", required=True)
     ap.add_argument("--practice", default=None)
+    ap.add_argument("--refs", default=None)
+    ap.add_argument("--skip", default="")
     ap.add_argument("--writing", default=None, help="글 다듬기 규칙.txt 경로 (8번 절에 내려받기 단추)")
     a = ap.parse_args()
 
@@ -192,18 +222,35 @@ def main():
         shutil.rmtree(d, ignore_errors=True)
         os.makedirs(d)
 
-    names = []
-    for rel in KIT_FILES + [LICENSE]:
-        src = os.path.join(a.kit, rel)
-        if not os.path.exists(src):
-            sys.exit(f"키트 파일이 없습니다: {src}")
-        shutil.copy(src, os.path.join(files_dir, os.path.basename(rel)))
-        names.append(os.path.basename(rel))
-    with zipfile.ZipFile(os.path.join(files_dir, "webjabo-kit.zip"), "w", zipfile.ZIP_DEFLATED) as z:
-        for n in names:
-            z.write(os.path.join(files_dir, n), n)
-    for k in "ABC":
-        shutil.copy(os.path.join(a.kit, "틀 미리보기", f"틀_{k}_파랑.png"), os.path.join(img_dir, f"frame_{k}.png"))
+    src = os.path.join(a.kit, KIT_ZIP)
+    if not os.path.exists(src):
+        sys.exit(f"키트 파일이 없습니다: {src}")
+    with zipfile.ZipFile(src) as z:
+        bad = z.testzip()
+        if bad:
+            sys.exit(f"키트 묶음이 깨졌습니다: {bad}")
+        kit_n = len(z.namelist())
+    shutil.copy(src, os.path.join(files_dir, KIT_ZIP))
+    kit_mb = os.path.getsize(src) / 1e6
+    refs_html = ""
+    if a.refs:
+        figs = []
+        for i, name in enumerate(SITUATIONS, 1):
+            rs = os.path.join(a.refs, f"refcat_{i}.jpg")
+            if not os.path.exists(rs):
+                sys.exit(f"모아보기 그림이 없습니다: {rs}")
+            dst = os.path.join(img_dir, f"ref_{i}.jpg")
+            try:
+                from PIL import Image
+                im = Image.open(rs).convert("RGB")
+                im.thumbnail((900, 900))
+                im.save(dst, quality=82)
+            except ImportError:
+                shutil.copy(rs, dst)
+            figs.append(f'<figure><a href="img/ref_{i}.jpg"><img src="img/ref_{i}.jpg" alt="{e(name)} 레퍼런스 10장" loading="lazy"></a>'
+                        f'<figcaption>{i}. {e(name)}</figcaption></figure>')
+        refs_html = ('<details><summary class="note">묶음에 든 상황별 레퍼런스 일곱 장 보기</summary>'
+                     f'<div class="frames">{"".join(figs)}</div></details>')
     practice = ""
     if a.practice and os.path.exists(a.practice):
         shutil.copy(a.practice, os.path.join(img_dir, "practice_outline.png"))
@@ -226,42 +273,26 @@ def main():
         sys.exit("문구 상자를 찾지 못했습니다")
     n = 0
     body, toc = [], []
+    skip = {int(x) for x in a.skip.split(",") if x.strip()}
+    sections = [s for s in sections if s["no"] not in skip]
     for s in sections:
         sid = f"s{s['no']}"
-        toc.append(f'<a href="#{sid}">{s["no"]}. {e(s["title"])}</a>')
-        part = [f'<section class="sec" id="{sid}"><h2>{s["no"]}. {e(s["title"])}</h2>']
+        toc.append(f'<a href="#{sid}">{e(s["title"])}</a>')
+        part = [f'<section class="sec" id="{sid}"><h2>{e(s["title"])}</h2>']
         if s["no"] == 1:
-            part.append(f"""<div class="card"><h3>웹자보 키트</h3>
-<p class="note">자보 프로젝트에 올릴 묶음 파일 하나입니다. 받은 webjabo-kit.zip을 풀지 말고 그대로 프로젝트 파일에 올립니다.</p>
-<a class="dl main" href="files/webjabo-kit.zip" download>웹자보 키트 받기 (webjabo-kit.zip)</a>
-<details><summary class="note">묶음이 올라가지 않으면 파일 넷을 따로 받습니다</summary>
-<a class="dl" href="files/compose.py" download>compose.py</a>
-<a class="dl" href="files/{e("자보 규칙.txt")}" download>자보 규칙.txt</a>
-<a class="dl" href="files/Pretendard-Bold.ttf" download>Pretendard-Bold.ttf</a>
-<a class="dl" href="files/Pretendard-Black.ttf" download>Pretendard-Black.ttf</a>
-</details>
-<p class="note">글꼴은 Pretendard(SIL 오픈 폰트 라이선스)입니다. <a href="files/{e(os.path.basename(LICENSE))}">라이선스 전문</a></p>
-<div class="frames"><figure><img src="img/frame_A.png" alt="A 활동 보고 틀"><figcaption>A 활동 보고</figcaption></figure>
-<figure><img src="img/frame_B.png" alt="B 행사 안내 틀"><figcaption>B 행사 안내</figcaption></figure>
-<figure><img src="img/frame_C.png" alt="C 성과 숫자 틀"><figcaption>C 성과 숫자</figcaption></figure></div></div>
+            part.append(f"""<div class="card"><h3>웹자보 파일</h3>
+<p class="note">웹자보 프로젝트에 올릴 묶음 파일 하나입니다({kit_mb:.1f}MB, 파일 {kit_n}개). 받은 webjabo-kit.zip을 풀지 말고 그대로 프로젝트 파일에 올립니다. 내 사진 한 장도 함께 올립니다.</p>
+<a class="dl main" href="files/webjabo-kit.zip" download>웹자보 파일 받기 (webjabo-kit.zip)</a>
+<p class="note">묶음 안에 상황별 레퍼런스 모아보기 일곱 장, 도우미 코드, 규칙, 글꼴(Pretendard, SIL 오픈 폰트 라이선스), 더불어민주당 · 구의회 로고가 들어 있습니다. 레퍼런스 웹자보의 저작권은 각 의원실에 있습니다.</p>
+{refs_html}</div>
 {practice}""")
         if s["no"] == 8 and writing:
             part.append(writing)
-        k = 0
         for it in s["items"]:
             n += 1
-            k += 1
             pid = f"t{n}"
-            label = it["label"]
-            m = re.match(r"^(\d+-\d+)\.\s*(.*)$", label)
-            if m:
-                num, label = m.group(1), m.group(2)
-            elif len(s["items"]) == 1:
-                num = str(s["no"])
-            else:
-                num = f'{s["no"]}-{k}'
-            head, _, rest = label.partition(". ")
-            part.append(f'<div class="card"><h3>{e(num)} · {e(head)}</h3>')
+            head, rest = card_title(it["label"])
+            part.append(f'<div class="card"><h3>{e(head)}</h3>')
             if rest:
                 part.append(f'<p class="note">{e(rest)}</p>')
             part.append(f'<div class="box fold"><pre id="{pid}" data-raw="{e(it["text"])}">{e(it["text"])}</pre></div><button class="more" type="button">전체 보기</button>')

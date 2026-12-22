@@ -49,7 +49,7 @@ def read(path):
         return list(csv.DictReader(f))
 
 
-WIDE = {"발췌", "조례명(원문)", "조례명", "비고", "구 목록", "정규화명", "없는 구", "이미 있는 구", "비슷한 조례가 있는 구",
+WIDE = {"발췌", "관련 조문", "본문이 겹치는 조례가 있는 구", "본문 확인 필요", "조례명(원문)", "조례명", "비고", "구 목록", "정규화명", "없는 구", "이미 있는 구", "비슷한 조례가 있는 구",
         "아직 없는 새 조례", "비슷한 것은 있음", "제목"}
 e = html.escape
 
@@ -133,13 +133,16 @@ def gaps_section(groups, cur_status, h="h2"):
                      "없는 구 수": len(g["없음"]), "없는 구": ", ".join(g["없음"]),
                      "이미 있는 구": ", ".join(g["정확"]),
                      "비슷한 조례가 있는 구": ", ".join(f"{gu}({nm})" for gu, nm in g["비슷"]),
+                     "본문 확인 필요": ", ".join(f"{gu}({nm})" for gu, nm in g["확인 필요"]),
                      "원문링크": g["링크"], MARK: g.get("자료 상태", "")})
     per_gu = []
     for gu in GU_ORDER:
         miss = [f'{g["조례명"]}({g["만든구"]})' for g in groups if g["판정"][gu][0] == "없음"]
-        sim = [g["조례명"] for g in groups if g["판정"][gu][0] == "비슷"]
-        per_gu.append({"구": gu, "없는 조례 수": len(miss), "아직 없는 새 조례": ", ".join(miss) or "-",
-                       "비슷한 것은 있음": ", ".join(sim)})
+        sim = [g["조례명"] for g in groups if g["판정"][gu][0] in ("비슷", "내용 겹침")]
+        chk = [g["조례명"] for g in groups if g["판정"][gu][0] == "확인 필요"]
+        how = next((g["판정"][gu][2] for g in groups if g["판정"][gu][2]), "이름")
+        per_gu.append({"구": gu, "비교 방법": how, "없는 조례 수": len(miss), "아직 없는 새 조례": ", ".join(miss) or "-",
+                       "비슷한 것은 있음": ", ".join(sim), "본문 확인 필요": ", ".join(chk)})
     notes = []
     if dates:
         notes.append(f"현행 조례 목록 기준일: {dates[0]}" + (f" ~ {dates[-1]}" if dates[-1] != dates[0] else "")
@@ -148,7 +151,8 @@ def gaps_section(groups, cur_status, h="h2"):
         notes.append("이번 주 목록을 받지 못해 이전 목록으로 비교한 구: " + ", ".join(stale))
     if no_list:
         notes.append("현행 목록이 없어 비교하지 못한 구(목록 없음으로 표시): " + ", ".join(no_list))
-    cols = ["조례명", "만든 구", "공포일", "없는 구 수", "없는 구", "이미 있는 구", "비슷한 조례가 있는 구", "원문링크"]
+    cols = ["조례명", "만든 구", "공포일", "없는 구 수", "없는 구", "이미 있는 구", "비슷한 조례가 있는 구", "본문 확인 필요",
+            "원문링크"]
     if any(r[MARK] for r in rows):
         cols.append(MARK)
     return f"""<{h}>다른 구가 새로 만든 조례와 아직 없는 구 ({len(groups)}건)</{h}>
@@ -156,8 +160,8 @@ def gaps_section(groups, cur_status, h="h2"):
 <p class="note">{e(" / ".join(notes))}</p>
 {table(rows, cols, link_cols=("원문링크",))}
 <{h}>구별로 보기: 우리 구에 아직 없는 새 조례</{h}>
-<p class="note">괄호 안은 그 조례를 만든 구다. 비슷한 것은 있음 칸에 오른 조례는 이름이 비슷한 조례가 그 구에 이미 있으니 내용을 견주어 본다.</p>
-{table(per_gu, ["구", "없는 조례 수", "아직 없는 새 조례", "비슷한 것은 있음"])}"""
+<p class="note">괄호 안은 그 조례를 만든 구다. 비슷한 것은 있음 칸은 이름이나 본문이 겹치는 조례가 그 구에 이미 있는 것이다. 본문 확인 필요 칸은 본문이 어느 정도 겹치는 조례가 있어 원문을 견주어 봐야 하는 것이다. 비교 방법이 이름인 구는 본문을 아직 받지 못해 이름만 견주었다.</p>
+{table(per_gu, ["구", "비교 방법", "없는 조례 수", "아직 없는 새 조례", "비슷한 것은 있음", "본문 확인 필요"])}"""
 
 
 def ordinances_section(od, od_groups, od_status, h="h2"):
@@ -204,23 +208,37 @@ def ordinances_main(groups, od, od_groups, od_status, cur_status):
 
 
 def gu_page(gu, groups, od, cur_status, stamp):
-    miss, sim = [], []
+    miss, sim, chk = [], [], []
     for g in groups:
-        kind, name = g["판정"][gu]
+        kind, name, how, sc = g["판정"][gu]
+        rel = " / ".join(g.get("관련", {}).get(gu, []))
         if kind == "없음":
-            miss.append({"조례명": g["조례명"], "만든 구": g["만든구"], "공포일": g["공포일"], "원문링크": g["링크"]})
-        elif kind == "비슷":
-            sim.append({"새 조례": g["조례명"], "만든 구": g["만든구"], f"{gu}의 비슷한 조례": name, "원문링크": g["링크"]})
+            miss.append({"조례명": g["조례명"], "만든 구": g["만든구"], "공포일": g["공포일"], "관련 조문": rel or "-",
+                         "원문링크": g["링크"]})
+        elif kind in ("비슷", "내용 겹침"):
+            sim.append({"새 조례": g["조례명"], "만든 구": g["만든구"], f"{gu}의 비슷한 조례": name,
+                        "겹치는 곳": "이름" if kind == "비슷" else "본문", "원문링크": g["링크"]})
+        elif kind == "확인 필요":
+            chk.append({"새 조례": g["조례명"], "만든 구": g["만든구"], f"{gu}에서 본문이 가장 가까운 조례": name,
+                        "관련 조문": rel or "-", "원문링크": g["링크"]})
+    content = any(g["판정"][gu][2] == "이름·내용" for g in groups)
     own = [r for r in od if r.get("구") == gu]
     st = next((s for s in cur_status if s.get("구") == gu), {})
     when = st.get("수집일") or "목록 없음"
     intro = (f"{gu} 쪽이다. 다른 구가 최근 30일에 새로 만든 조례 가운데 {gu}의 현행 조례 목록(자치법규정보시스템, 기준일 {e(when)})에 "
              f"같은 이름이 없는 것과, {gu}가 최근 30일에 공포한 조례를 모았다. {e(gaps.METHOD_LINE)}")
-    body = f"""<h2>{gu}에 아직 없는 새 조례 ({len(miss)}건)</h2>
-{table(miss, ["조례명", "만든 구", "공포일", "원문링크"], link_cols=("원문링크",))}
-<h2>이름이 비슷한 조례가 {gu}에 이미 있는 것 ({len(sim)}건)</h2>
-<p class="note">내용을 견주어 볼 만한 것이다. 이미 있는 것으로 보고 추천하지 않는다.</p>
-{table(sim, ["새 조례", "만든 구", f"{gu}의 비슷한 조례", "원문링크"], link_cols=("원문링크",))}
+    how_line = (f"{gu}는 현행 조례 본문(제1조 목적과 조 제목)까지 받아 두어 이름과 본문을 함께 견주었다."
+                if content else f"{gu}는 본문을 아직 받지 못해 이름만 견주었다. 아직 없는 새 조례에 오른 것도 다른 이름으로 이미 있을 수 있으니 추천하기 전에 현행 목록을 확인한다.")
+    body = f"""<p class="note">{e(how_line)}</p>
+<h2>{gu}에 아직 없는 새 조례 ({len(miss)}건)</h2>
+<p class="note">관련 조문 칸은 이름이 다른 {gu} 조례 안에 이 주제를 다루는 조가 있는 것이다. 조례 하나를 따로 두지는 않았지만 일부는 이미 다룬다.</p>
+{table(miss, ["조례명", "만든 구", "공포일", "관련 조문", "원문링크"], link_cols=("원문링크",))}
+<h2>본문을 견주어 봐야 하는 것 ({len(chk)}건)</h2>
+<p class="note">본문이 어느 정도 겹치는 {gu} 조례가 있다. 있다고도 없다고도 단정하지 않는다. 두 원문을 열어 견주어 본 뒤에 추천한다.</p>
+{table(chk, ["새 조례", "만든 구", f"{gu}에서 본문이 가장 가까운 조례", "관련 조문", "원문링크"], link_cols=("원문링크",))}
+<h2>비슷한 조례가 {gu}에 이미 있는 것 ({len(sim)}건)</h2>
+<p class="note">이름이나 본문이 많이 겹치는 조례가 이미 있다. 이미 있는 것으로 보고 추천하지 않는다.</p>
+{table(sim, ["새 조례", "만든 구", f"{gu}의 비슷한 조례", "겹치는 곳", "원문링크"], link_cols=("원문링크",))}
 <h2>{gu}가 최근 30일에 공포한 조례 ({len(own)}건)</h2>
 {table(own, ["조례명(원문)", "제개정구분", "공포일자", "원문링크"], link_cols=("원문링크",))}"""
     return page(f"{gu} 조례 쪽", intro, body, stamp, base="../")
@@ -251,10 +269,19 @@ def main():
     od_status = read(latest("ordinances_status"))
     cur = read(os.path.join(OUT, "current_ordinances.csv"))
     cur_status = read(os.path.join(OUT, "current_ordinances_status.csv"))
-    groups, flat = gaps.compute(od, cur, cur_status)
+    groups, flat = gaps.compute(od, cur, cur_status, read(os.path.join(OUT, "ordinance_texts.csv")))
 
-    for r in sp:
+    sp90 = read(os.path.join(OUT, "speeches_archive.csv"))
+    for r in sp + sp90:
         r["발췌"] = cut(r.get("발췌", ""))
+    sp90.sort(key=lambda r: (r.get("발언일", ""), r.get("구", "")), reverse=True)
+    e_d = date.fromisoformat(end)
+    def win(lo, hi):
+        a_, b_ = (e_d - timedelta(days=hi)).isoformat(), (e_d - timedelta(days=lo)).isoformat()
+        return sum(1 for r in sp90 if a_ < (r.get("발언일") or "") <= b_)
+    sp90_start = (e_d - timedelta(days=90)).isoformat()
+    sp90_summary = (f'<p>구간별 건수: 최근 30일 {win(0, 30)}건 · 31~60일 전 {win(30, 60)}건 · 61~90일 전 {win(60, 90)}건. '
+                    f'발언한 구 {len(set(r["구"] for r in sp90))}곳. 최근 발언이 위.</p>')
     sp.sort(key=lambda r: (r.get("발언일", ""), r.get("구", "")), reverse=True)
     od.sort(key=lambda r: (r.get("공포일자", ""), r.get("구", "")), reverse=True)
     od_groups.sort(key=lambda r: (-int(r.get("구 수") or 0), r.get("정규화명", "")))
@@ -263,13 +290,20 @@ def main():
              "매일 아침 6시 40분쯤 자동으로 새로 모은다.")
     src = "각 구의회 회의록 사이트, 자치법규정보시스템(ELIS), 국가법령정보센터에 공개된 자료를 모은 것이다."
     sp_intro = (f"서울 25개 구의회 본회의 5분 자유발언을 모았다. {src} 칸은 구, 의원, 발언일, 회의, 제목, 발췌, 원문 링크다. "
-                "임시회의록은 확정본과 다를 수 있으니 인용할 때는 원문 링크에서 확인한다. 같은 내용 CSV: speeches.csv")
+                "임시회의록은 확정본과 다를 수 있으니 인용할 때는 원문 링크에서 확인한다. 같은 내용 CSV: speeches.csv. "
+                "두세 달 치를 보려면 speeches_90.html(최근 90일)을 연다.")
+    sp90_intro = (f"서울 25개 구의회 본회의 5분 자유발언 최근 90일({sp90_start} ~ {end}) 모음이다. {src} "
+                  "매일 모은 자료를 90일까지 쌓아 둔다. 한 달 치만 볼 때는 speeches.html을 쓴다. 같은 내용 CSV: speeches_90.csv")
     od_intro = (f"서울 25개 구가 최근 30일에 공포한 조례 제정·개정·폐지를 모았다. {src} "
                 "다른 구가 새로 만든 조례가 어느 구에 아직 없는지도 함께 적었다. "
                 "같은 내용 CSV: ordinances.csv, ordinance_gaps.csv, current_ordinances.csv")
 
     pages = {
         "speeches.html": page("서울 25개 구의회 5분 자유발언", sp_intro, speeches_section(sp, sp_status), stamp),
+        "speeches_90.html": page("서울 25개 구의회 5분 자유발언 (최근 90일)", sp90_intro,
+                                 sp90_summary + f"<h2>5분 자유발언 ({len(sp90)}건)</h2>"
+                                 + table(sp90, ["구", "의원", "발언일", "회의(회차·차수)", "제목", "발췌", "원문링크"], link_cols=("원문링크",)),
+                                 stamp),
         "ordinances.html": page("서울 25개 구 조례 요약", od_intro,
                                 ordinances_main(groups, od, od_groups, od_status, cur_status), stamp),
         "ordinances_all.html": page("서울 25개 구 조례 전체", od_intro,
@@ -302,7 +336,7 @@ li{{margin:6px 0}}
 쪽마다 한 주제만 담았으니 필요한 쪽을 열어 읽는다.</p>
 {status_line}
 <ul>
-<li><a href="speeches.html">5분 자유발언</a>: {len(sp)}건 (구·의원·발언일·제목·발췌·원문 링크)</li>
+<li><a href="speeches.html">5분 자유발언</a>: {len(sp)}건 (구·의원·발언일·제목·발췌·원문 링크) · <a href="speeches_90.html">최근 90일</a> {len(sp90)}건</li>
 <li><a href="ordinances.html">조례 제정·개정·폐지</a>: {len(od)}건. 이 가운데 새로 만든 조례 {len(groups)}건마다 그 조례가 아직 없는 구를 함께 적었다</li>
 <li><a href="kit/">강의 자료</a>: 웹자보 키트, 지침 문구</li>
 <li><a href="all.html">한 쪽에 모두 보기</a></li>
@@ -344,6 +378,8 @@ li{{margin:6px 0}}
             shutil.copy(p, os.path.join(DOCS, f"{prefix}.csv"))
     if sp:
         write_csv(os.path.join(DOCS, "speeches.csv"), sp)
+    if sp90:
+        write_csv(os.path.join(DOCS, "speeches_90.csv"), sp90)
     for name in ("current_ordinances.csv", "current_ordinances_status.csv"):
         if os.path.exists(os.path.join(OUT, name)):
             shutil.copy(os.path.join(OUT, name), os.path.join(DOCS, name))
