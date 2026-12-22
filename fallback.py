@@ -4,8 +4,9 @@
 어떤 구가 실패로 판정되나
     5분발언  speeches_status_<날짜>.csv 의 '수집 성공 여부'가 '성공'이 아닌 구.
              파일 자체가 없으면(수집기가 통째로 멈춤) 25개 구 모두.
-    조례     ordinances_status_<날짜>.csv 에서 ELIS상태 또는 law.go.kr상태가 'ok'가 아닌 구.
-             (ELIS가 멈추면 25개 구 모두.) 파일이 없으면 25개 구 모두.
+    조례     ordinances_status_<날짜>.csv 에서 law.go.kr상태가 'ok'가 아닌 구. 파일이 없으면 25개 구 모두.
+             ELIS는 보조 출처다(시행일자·원문 링크). GitHub Actions 서버(해외)에서는 ELIS가 열리지 않으므로
+             ELIS가 실패해도 law.go.kr 자료가 있으면 그 구는 성공으로 본다.
 
 실패한 구는 output/last_good/ 에 남겨 둔 그 구의 마지막 성공 자료를 오늘 파일에 넣고
 '자료 상태' 칸에 '수집 실패(어제 자료)'처럼 적는다(이틀 이상 지났으면 날짜를 적는다).
@@ -164,7 +165,7 @@ def main():
     files = {"ordinances": (os.path.join(OUT, f"ordinances_{d}.csv"), ORD_COLS),
              "ordinances_rules": (os.path.join(OUT, f"ordinances_rules_{d}.csv"), ORD_COLS + ["법규종류"])}
     fallback("ordinances", files, os.path.join(OUT, f"ordinances_status_{d}.csv"),
-             lambda r: r.get("ELIS상태") == "ok" and r.get("law.go.kr상태") == "ok", "수집 상태", "공포일자",
+             lambda r: r.get("law.go.kr상태") == "ok", "수집 상태", "공포일자",
              start, today)
     # 묶음 표는 채워 넣은 뒤의 조례 목록으로 다시 만든다
     write(os.path.join(OUT, f"ordinances_groups_{d}.csv"), GROUP_COLS, make_groups(files["ordinances"][1]))
