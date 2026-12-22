@@ -1,0 +1,47 @@
+name: daily-collect
+on:
+  schedule:
+    - cron: "37 21 * * *"   # 한국 시간 매일 06:37
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "시험 실행: 이 구만 5분발언을 모아 보고 커밋하지 않는다 (쉼표로 구분, 예: 강남구,구로구). 비우면 전체 실행 후 커밋"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: daily-collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # 해외(미국) IP에서 사이트마다 열리는지 먼저 본다. 결과는 로그와 output/hosts_check.csv
+      - name: host check
+        run: python3 check_hosts.py || true
+      - name: test run (only)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.only != '' }}
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          export TZ=Asia/Seoul
+          python3 speeches/collect.py --only "$ONLY" --no-clik --outdir /tmp/test-out || true
+          cat /tmp/test-out/speeches_status_*_partial.csv || true
+      - name: full run
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.only == '' }}
+        run: ./run_daily.sh
+      - name: commit
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.only == '' }}
+        run: |
+          git config user.name "daily-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A output docs
+          git commit -m "daily $(TZ=Asia/Seoul date +%F)" || echo "no changes"
+          git push
