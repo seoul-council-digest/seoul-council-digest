@@ -147,6 +147,7 @@ def main():
     ap.add_argument("--md", required=True)
     ap.add_argument("--kit", required=True)
     ap.add_argument("--practice", default=None)
+    ap.add_argument("--writing", default=None, help="글 다듬기 규칙.txt 경로 (8번 절에 내려받기 단추)")
     a = ap.parse_args()
 
     out = os.path.join(ROOT, "docs", "kit")
@@ -174,6 +175,16 @@ def main():
                     '사진은 휴대폰에 있는 행사 사진 아무것이나 씁니다.</p>'
                     '<a class="dl" href="img/practice_outline.png" download>연습용 개요서 받기</a>')
 
+    writing = ""
+    if a.writing:
+        if not os.path.exists(a.writing):
+            sys.exit(f"글 다듬기 규칙 파일이 없습니다: {a.writing}")
+        wname = os.path.basename(a.writing)
+        shutil.copy(a.writing, os.path.join(files_dir, wname))
+        writing = (f'<h3>글 다듬기 규칙 파일</h3><p class="note">글 다듬기 프로젝트의 프로젝트 파일에 올립니다. '
+                   f'AI가 쓴 글에 자주 나오는 패턴 22가지와 고치는 법이 들어 있습니다.</p>'
+                   f'<a class="dl main" href="files/{e(wname)}" download>{e(wname)} 받기</a>')
+
     sections = parse(a.md)
     if not sections:
         sys.exit("문구 상자를 찾지 못했습니다")
@@ -198,6 +209,8 @@ def main():
 <figure><img src="img/frame_B.png" alt="B 행사 안내 틀"><figcaption>B 행사 안내</figcaption></figure>
 <figure><img src="img/frame_C.png" alt="C 성과 숫자 틀"><figcaption>C 성과 숫자</figcaption></figure></div>
 {practice}""")
+        if s["no"] == 8 and writing:
+            part.append(writing)
         k = 0
         for it in s["items"]:
             n += 1
