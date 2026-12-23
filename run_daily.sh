@@ -26,3 +26,5 @@ python3 ordinances/texts.py --limit 300 || echo "조례 본문 받기 일부 실
 # 5분발언은 최근 90일까지 쌓아 둔다(speeches_90.html). 매일 받는 것은 30일 그대로
 python3 speeches/archive.py --end "$END" --keep-days 90 || echo "5분발언 90일 모음 실패"
 python3 build_site.py --start "$START" --end "$END"
+# ChatGPT 프로젝트에 올릴 엑셀 파일(조례 동향 · 5분발언 소재)
+python3 tools/build_files.py || echo "엑셀 파일 만들기 실패"

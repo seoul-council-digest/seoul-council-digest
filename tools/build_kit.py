@@ -15,6 +15,7 @@
 문구 속 [○○구]·{구 주소}·{표 주소}는 쪽을 연 휴대폰에서 자바스크립트가 바꾼다.
 표 주소는 이 쪽 주소의 한 단계 위 폴더다. 그래서 저장소 이름이 정해지지 않아도 그대로 돈다.
 """
+from urllib.parse import quote
 import argparse
 import html
 import json
@@ -31,6 +32,8 @@ sys.path.insert(0, os.path.join(ROOT, "ordinances"))
 from collect import GU_ORDER  # noqa: E402
 
 KIT_ZIP = "webjabo-kit.zip"
+# 매일 아침 tools/build_files.py가 docs/files/에 만드는 자료 파일 (절 번호: 파일 이름, 프로젝트 이름)
+DATA_FILES = {2: ("조례 동향 자료.txt", "조례 동향"), 7: ("5분발언 자료.txt", "5분발언 소재")}
 SITUATIONS = ["행사 안내", "활동 보고", "예산·성과", "발언·질의", "의정 모음", "인사", "정책 알림"]
 e = html.escape
 DAY_TITLES = [("월요일", "월요일 알림 문구"), ("수요일", "수요일 알림 문구"), ("매월", "매월 알림 문구"), ("매일", "매일 알림 문구")]
@@ -297,6 +300,11 @@ def main():
 {practice}""")
         if s["no"] == 8 and writing:
             part.append(writing)
+        if s["no"] in DATA_FILES:
+            fname, what = DATA_FILES[s["no"]]
+            part.append(f'<div class="card"><h3>{e(what)} 파일</h3><p class="note">{e(what)} 프로젝트의 출처 탭에 올립니다. '
+                        f'매일 아침 새 자료로 바뀌니 한 달에 한 번쯤 새로 받아 바꿔 올립니다.</p>'
+                        f'<a class="dl main" href="../files/{quote(fname)}" download="{e(fname)}">{e(fname)} 받기</a>{dl_note}</div>')
         for it in s["items"]:
             n += 1
             pid = f"t{n}"

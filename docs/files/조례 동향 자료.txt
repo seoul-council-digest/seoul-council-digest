@@ -1,0 +1,1453 @@
+[안내]
+서울 25개 구 조례 동향 자료
+갱신 2026-12-23 06:01 (한국 시간) · 수집 2026-11-22 ~ 2026-12-22 (최근 30일)
+최근 30일 공포 247건: 새로 만든 조례(제정) 48건 · 고친 조례(일부개정 187 · 전부개정 12) 199건 · 없앤 조례(폐지) 0건
+
+구역 설명
+- 최근 30일 조례 구역: 25개 구가 최근 30일에 공포한 조례 전부. 제개정구분 칸이 제정(새로 만든 조례), 일부개정·전부개정(고친 조례), 폐지(없앤 조례)를 가른다.
+- 여러 구가 손본 조례 구역: 같은 이름의 조례를 같은 구분으로 손본 구가 둘 이상인 것. 구 수가 많은 순.
+- 새 조례 구별 판정 구역: 최근 30일에 제정된 조례마다 25개 구에 같은 조례가 있는지 본 결과. 우리 구 줄만 골라 본다.
+  판정 없음: 우리 구 현행 조례에 제목이 닮은 조례도 없다(우리 구에 아직 없는 새 조례).
+  판정 확인 필요 · 내용 겹침: 제목이 닮은 조례가 있어 본문을 견주어 봐야 한다. 비슷한 조례명 칸에 우리 구 조례 이름이 있다.
+  판정 정확 · 비슷: 우리 구에 이미 같은 조례가 있다.
+  판정 만든 구: 그 조례를 만든 구 자신이다.
+판정은 제목이 닮은 조례만 본문(제1조 목적과 조 제목)까지 견준 것이라, 제목이 전혀 다른 조례 안에 같은 내용이 있을 수 있다.
+
+출처: 자치법규정보시스템(ELIS) · 국가법령정보센터 · 각 구의회 사이트. 조례 내용은 원문링크에서 확인한다.
+이 파일은 받은 날의 자료다. 한 달이 지나면 자료 페이지에서 새로 받아 프로젝트에 다시 올린다.
+
+[최근 30일 조례] 247줄
+구	조례명(원문)	제개정구분	공포일자	시행일자	원문링크
+종로구	서울특별시 종로구 건설기술자문위원회 운영 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197533&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 공무원 직무발명 보상 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197519&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 교통안전 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197521&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 도시농업 육성 및 지원에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197495&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 도시비우기사업 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197537&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 물가대책위원회 구성 및 운영에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197539&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 양성평등 기본 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197535&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 자원순환센터건립기금 설치 및 운용 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197525&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 재난 및 안전관리 기본 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197527&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 제안제도 운영에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197531&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 지방보조금 관리 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197493&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 통합방위협의회 구성 및 운영에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197523&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 학술연구용역 심의위원회 설치 및 운영 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197497&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 행정기구 설치 조례	전부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197491&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구의회 기본 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197529&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 지방공무원 정원 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197541&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 공무원 직류 운영에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 주민자치회 및 자치회관 설치ㆍ운영 조례	전부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197583&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 위원회 구성 및 운영에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197585&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 의류봉제산업 지원 및 육성에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197543&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 공공자금 운용 및 관리 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 구세 감면 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197545&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구립 미술관 운영 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197547&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 문학관 자료 수집 및 관리 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 관광진흥 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197589&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 체육시설의 설치 및 운영 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197591&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 개인하수처리시설 청소 및 분뇨의 처리에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197551&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 폐기물 관리 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197593&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197553&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 어르신 교통비 지원에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197555&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 주차장 설치 및 관리 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197595&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 부설주차장 설치 특례에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 정원문화 조성 및 진흥에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 지역 돌봄 통합지원에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197561&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 그냥해드림센터 설치 및 운영에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 여성시설 설치 및 운영 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197599&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 여성의 경제활동 촉진과 경력단절 예방에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197563&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 재난 및 안전관리 기본 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197601&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 재난현장 통합지원본부 설치 및 운영 조례	전부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197565&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 지하안전관리에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구 정비사업 자문단 설치 및 운영에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구 감염병 예방접종 지원에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197607&gubun=ELIS&conDatGubunCd=0
+종로구	서울특별시 종로구의회 의원 의정활동비, 월정수당, 여비 지급에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197567&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구의회 사무국 설치 및 직원 정원 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197569&gubun=ELIS&conDatGubunCd=1
+종로구	서울특별시 종로구의회 정책지원관 운영 및 관리에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구 인공지능 기본조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197659&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 기금관리 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197629&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구립도서관 설치ㆍ운영 및 독서문화진흥 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197661&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구 식품접객업 옥외영업에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구 주차장 설치 및 관리 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197633&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구 임신ㆍ출산 지원에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197663&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구의회 의원 의정활동비 등 지급에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197635&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구의회 행정사무감사 및 조사에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197637&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구 공공자금 운용 및 관리에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 광진사랑상품권의 발행 및 운영에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197667&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구 기업지원 및 육성에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197639&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 일자리 창출 및 고용촉진 지원 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197669&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 관급공사 구민 우선고용에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 독도교육 지원 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 청소년 도박중독 예방 및 지원 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 무인점포 안전관리에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	제정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 아동학대 예방 및 방지에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197653&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구 아동복지심의위원회 구성 및 운영 등에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197655&gubun=ELIS&conDatGubunCd=1
+광진구	서울특별시 광진구 자립준비청년 등의 자립 지원에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197671&gubun=ELIS&conDatGubunCd=0
+광진구	서울특별시 광진구 유해조류 피해예방 및 관리에 관한 조례	전부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197673&gubun=ELIS&conDatGubunCd=1
+강남구	서울특별시 강남구 공무원 후생복지 운영 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197699&gubun=ELIS&conDatGubunCd=0
+강남구	서울특별시 강남구 공유재산 및 물품 관리 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197675&gubun=ELIS&conDatGubunCd=1
+강남구	서울특별시 강남구 소상공인 지원에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197701&gubun=ELIS&conDatGubunCd=0
+강남구	서울특별시 강남구 청년 기본 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197703&gubun=ELIS&conDatGubunCd=1
+강남구	서울특별시 강남구 지역 돌봄 통합지원에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197679&gubun=ELIS&conDatGubunCd=1
+강남구	서울특별시 강남구 지역사회보장협의체 운영 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197677&gubun=ELIS&conDatGubunCd=1
+강남구	서울특별시 강남구 분뇨수집ㆍ운반 및 개인하수처리시설 청소에 관한 조례	일부개정	2026-12-18		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197705&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 지방공무원 복무 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195993&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 지방공무원 정원 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195995&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 행정기구 설치 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195997&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 주민자치회 및 자치회관 설치ㆍ운영에 관한 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195927&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 새마을운동조직 육성 및 지원에 관한 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195999&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 새마을장학금 지급 조례	전부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196001&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 통장 및 통장자녀 장학금 지급 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195929&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 양천사랑상품권 발행 및 운영에 관한 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196003&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 공유재산 및 물품관리 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195931&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 독도교육 지원 조례	제정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195933&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 안양천 수상레저시설 운영 및 관리 조례	제정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 재향군인 예우 및 지원에 관한 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196005&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 한국수화언어 활성화 지원 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195937&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 효행 장려 및 지원에 관한 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196007&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 재난안전대책본부 구성 및 운영에 관한 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196009&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 재난현장 통합지원본부 설치 및 운영에 관한 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196019&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 중대재해 예방 및 관리에 관한 조례	제정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 화학물질 안전관리에 관한 조례	제정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 폐의약품의 처리에 관한 조례	제정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구 공동주택 지원 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196015&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 영양관리 조례	제정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구 아동ㆍ청소년 정신건강 지원에 관한 조례	전부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196059&gubun=ELIS&conDatGubunCd=0
+양천구	서울특별시 양천구의회 의원 의정활동비 등 지급에 관한 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196061&gubun=ELIS&conDatGubunCd=1
+양천구	서울특별시 양천구의회 지방공무원 복무 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196063&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구 구세 감면 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196025&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구의회 의정 홍보 등에 관한 조례	제정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+서초구	서울특별시 서초구 환경교육의 활성화 및 지원에 관한 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196075&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구 기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196029&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구 환경 기본 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196077&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구 에너지 기본 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196079&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구 음식물류 폐기물 감량기기 설치 지원 및 운용 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196081&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구 가로수 조성 및 관리 조례	제정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구 반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	제정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+서초구	서울특별시 서초구 산모ㆍ신생아 건강관리 지원 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196085&gubun=ELIS&conDatGubunCd=0
+서초구	서울특별시 서초구 건축안전특별회계 설치 및 운용 조례	일부개정	2026-12-17		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196087&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 상징물에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195259&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 광고게재에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195277&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 구정평가단 구성과 운영 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195287&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 마을공동체 만들기 지원 등에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195267&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 먹거리 기본 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195269&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 명예구민증 수여 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195319&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 물가대책위원회 설치 및 운영에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195283&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 사회적경제 활성화 지원 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195251&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 사회적기업 육성 및 지원 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195317&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 생활폐기물 수집ㆍ운반 대행업체 평가 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195311&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 서대문문화체육회관 설치 및 운영 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195279&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 서대문자연사박물관 설치ㆍ운영 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195305&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 서대문형무소역사관 설치 및 운영 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195285&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 성별영향평가 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195249&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 소통 및 홍보매체 운영에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195253&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 식생활교육 지원 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195263&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 에너지 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195303&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 일자리창출위원회 설치 및 운영에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195261&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 작은도서관 설치ㆍ운영 및 지원에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195255&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 장애인복지위원회 구성 및 운영 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195307&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 재난 및 안전관리 기본 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195273&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 재난현장 통합지원본부 설치 및 운영 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195265&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 지명위원회 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195275&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 지방공무원 후생복지에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195309&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 지역개발 및 지하보행네트워크 조성 기금 설치 및 운용에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195257&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 체육진흥협의회 구성 및 운영 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195301&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 친환경 도시농업 활성화 및 지원에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195321&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 통합방위협의회 구성 및 운영 등에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195315&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 행정기구 설치 조례	전부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195313&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 환경 기본 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195281&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구립도서관 설치 및 운영 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195271&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구의회 기본 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195299&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 카페 폭포 장학금 지원 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195323&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 카페 폭포 운영 및 청년희망드림기금 설치ㆍ운용에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195293&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구와 국내외 도시간 자매결연에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195289&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 공용 청사 및 시설 건립 기금 설치 및 운용에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195327&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 주택 임대차 중개보수 지원에 관한 조례	제정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 통학버스노동자 지원센터 설치 및 운영에 관한 조례	제정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 체육시설의 설치 및 운영 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195333&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 국제문화행사 지원에 관한 조례	제정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 교육협력특화지구 운영 및 지원에 관한 조례	전부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195337&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 민주시민교육에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195339&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 청년 기본 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195379&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	제정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 폐기물 관리 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195381&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 음식물류 폐기물 발생억제, 수집ㆍ운반 및 재활용에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195343&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 마을버스 재정지원에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195383&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 출산 및 양육 지원에 관한 조례	전부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195385&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 공동주택 지원 및 관리 등에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195387&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 소규모 공동주택관리 지원에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195389&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 녹색건축물 조성 지원 조례	제정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구 건축안전특별회계 설치 및 운용 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195393&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 지역자율방재단 운영 등에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195395&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 도로점용허가 및 점용료 등 징수 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195397&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	제정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구 정원문화 조성 및 진흥에 관한 조례	제정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195345&gubun=ELIS&conDatGubunCd=0
+서대문구	서울특별시 서대문구의회 행정사무감사 및 조사에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195403&gubun=ELIS&conDatGubunCd=1
+서대문구	서울특별시 서대문구의회 의원의 의정활동비 등 지급에 관한 조례	일부개정	2026-12-16		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195347&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 주민의견수렴에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192795&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 공유재산관리기금 설치 및 운용에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192849&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 교육경비 보조에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192857&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 물가대책위원회 설치 및 운영에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192799&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 성별영향평가 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192855&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 양성평등 기본 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192803&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 옥외광고발전기금 설치 및 운용조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192797&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 정비사업특별회계 설치 및 운용 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192851&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 평생교육진흥 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192853&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 환경공무관 자녀 학자금 대여기금 설치 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192805&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 도로 점용허가 및 점용료 등 징수 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192807&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 지방공무원 정원 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192859&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 동작사랑상품권의 발행 및 운영 등에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192809&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 산학 클러스터형 스타트업ㆍ벤처기업 육성 및 지원에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192811&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 동작일자리주식회사 출자 및 지원에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192813&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 유통기업상생발전 및 전통상업보존구역 지정 등에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192861&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 재활용품판매대금관리기금 설치 및 운용 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192863&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 보훈회관 설치 및 운영에 관한 조례	제정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 상징물 조례	제정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 종합행정타운 내 특별임대상가 설치 및 관리 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192865&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 세계청년대회 지원에 관한 조례	제정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 명예구민증 수여 조례	제정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 주민자치회 설치ㆍ운영에 관한 조례	전부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192903&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 파크골프 활성화 및 지원 조례	제정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 명장 선정 및 지원에 관한 조례	제정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 일자리정책 기본 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192907&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 청년 마음건강 증진 조례	제정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 의용소방대 지원에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192909&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 주택용 소방시설 설치 지원에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192871&gubun=ELIS&conDatGubunCd=0
+동작구	서울특별시 동작구 청년 기본 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192911&gubun=ELIS&conDatGubunCd=1
+동작구	서울특별시 동작구 지역서점 활성화에 관한 조례	제정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+구로구	서울특별시 구로구의회 의원의 비용 지급에 관한 조례	일부개정	2026-12-10		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192847&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구 지방공무원 복무 조례	일부개정	2026-12-08		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2191965&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구 지방공무원 정원 조례	일부개정	2026-12-08		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2191967&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구의회의원 의정활동비 등 지급에 관한 조례	일부개정	2026-12-08		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2191969&gubun=ELIS&conDatGubunCd=1
+서초구	서울특별시 서초구의회 공무원 복무 조례	일부개정	2026-12-08		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2191971&gubun=ELIS&conDatGubunCd=1
+마포구	서울특별시 마포구립 체육시설의 설치 및 운영 조례	일부개정	2026-12-03		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2191369&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 공무원 직무발명 보상 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190025&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 기금관리 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190027&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 문화예술 진흥 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2189995&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 물가대책위원회 설치 및 운영 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2189997&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 미래혁신기술 진흥 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190035&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 사회적경제 기본조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190005&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 사회적기업 육성에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190039&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 아동친화도시 조성에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190001&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 온마을돌봄 지원에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190041&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 일자리 정책 및 창출에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190029&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 정책실명제 운영 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190031&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 제안제도 운영에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190037&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 지역상권 상생협력에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190033&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 청소년육성위원회 및 지도협의회 운영 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2189999&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 통합방위협의회 구성 및 운영 등에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190023&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 학술연구용역 관리 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190003&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 행정기구 설치 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2189991&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구립합창단 운영 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2189993&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 주민자치회 및 자치회관 설치ㆍ운영에 관한 조례	전부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190007&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 민주평화통일자문회의 은평구협의회 지원에 관한 조례	제정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 공유재산 및 물품 관리 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190009&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 민주시민교육에 관한 조례	제정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	제정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 평생돌봄복지재단 설립 및 운영에 관한 조례	제정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 청년 기본 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190045&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 고령친화도시 조성에 관한 조례	제정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 노인일자리 창출 및 지원 조례	제정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+은평구	서울특별시 은평구 분뇨 처리 및 개인하수처리시설 청소에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190049&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 공중화장실 설치 및 관리 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190051&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 주차장 설치 및 관리 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190059&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 재난 및 안전관리 기본조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190053&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 재난현장 통합지원본부 설치 및 운영 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190055&gubun=ELIS&conDatGubunCd=1
+은평구	서울특별시 은평구 자살예방 및 생명존중문화 조성을 위한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190057&gubun=ELIS&conDatGubunCd=0
+마포구	서울특별시 마포구 주민자치회 및 자치회관 설치ㆍ운영 조례	전부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190101&gubun=ELIS&conDatGubunCd=0
+마포구	서울특별시 마포구 공유 촉진 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190105&gubun=ELIS&conDatGubunCd=0
+마포구	서울특별시 마포구 자율방범대 지원에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190107&gubun=ELIS&conDatGubunCd=1
+마포구	서울특별시 마포구립 윈드오케스트라 설치 및 운영 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190109&gubun=ELIS&conDatGubunCd=0
+마포구	서울특별시 마포구 구립예술합창단 설치ㆍ운영 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190111&gubun=ELIS&conDatGubunCd=0
+마포구	서울특별시 마포구 청년일자리 창출 촉진에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190113&gubun=ELIS&conDatGubunCd=0
+마포구	서울특별시 마포구 중증장애인 차량용 보조기기 지원 조례	제정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+마포구	서울특별시 마포구 출산 및 양육 지원에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190061&gubun=ELIS&conDatGubunCd=0
+마포구	서울특별시 마포구 계절 인플루엔자 예방접종 및 위탁에 관한 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190117&gubun=ELIS&conDatGubunCd=0
+마포구	서울특별시 마포구 백일해 예방접종 지원 조례	일부개정	2026-11-26		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190063&gubun=ELIS&conDatGubunCd=0
+
+[여러 구가 손본 조례] 30줄
+정규화명	제개정구분	구 수	구 목록	최근 공포일
+지방공무원 정원 조례	일부개정	4	종로구, 양천구, 동작구, 서초구	2026-12-18
+청년 기본 조례	일부개정	4	은평구, 서대문구, 동작구, 강남구	2026-12-18
+공유재산 및 물품 관리 조례	일부개정	3	은평구, 양천구, 강남구	2026-12-18
+구의회 의원 의정활동비 등 지급에 관한 조례	일부개정	3	광진구, 양천구, 서초구	2026-12-18
+재난 및 안전관리 기본 조례	일부개정	3	종로구, 은평구, 서대문구	2026-12-18
+주차장 설치 및 관리 조례	일부개정	3	종로구, 광진구, 은평구	2026-12-18
+건축안전특별회계 설치 및 운용 조례	일부개정	2	서대문구, 서초구	2026-12-17
+공무원 직무발명 보상 조례	일부개정	2	종로구, 은평구	2026-12-18
+구세 감면 조례	일부개정	2	종로구, 서초구	2026-12-18
+구의회 기본 조례	일부개정	2	종로구, 서대문구	2026-12-18
+구의회 행정사무감사 및 조사에 관한 조례	일부개정	2	광진구, 서대문구	2026-12-18
+기금관리 조례	일부개정	2	광진구, 은평구	2026-12-18
+기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본 조례	일부개정	2	종로구, 서초구	2026-12-18
+도로점용허가 및 점용료 등 징수 조례	일부개정	2	서대문구, 동작구	2026-12-16
+독도교육 지원 조례	제정	2	광진구, 양천구	2026-12-18
+물가대책위원회 설치 및 운영에 관한 조례	일부개정	2	서대문구, 동작구	2026-12-16
+성별영향평가 조례	일부개정	2	서대문구, 동작구	2026-12-16
+양성평등 기본 조례	일부개정	2	종로구, 동작구	2026-12-18
+재난현장 통합지원본부 설치 및 운영 조례	일부개정	2	은평구, 서대문구	2026-12-16
+정원문화 조성 및 진흥에 관한 조례	제정	2	종로구, 서대문구	2026-12-18
+제안제도 운영에 관한 조례	일부개정	2	종로구, 은평구	2026-12-18
+주민자치회 및 자치회관 설치ㆍ운영 조례	전부개정	2	종로구, 마포구	2026-12-18
+지방공무원 복무 조례	일부개정	2	양천구, 서초구	2026-12-17
+지역 돌봄 통합지원에 관한 조례	일부개정	2	종로구, 강남구	2026-12-18
+체육시설의 설치 및 운영 조례	일부개정	2	종로구, 서대문구	2026-12-18
+통합방위협의회 구성 및 운영 등에 관한 조례	일부개정	2	은평구, 서대문구	2026-12-16
+폐기물 관리 조례	일부개정	2	종로구, 서대문구	2026-12-18
+행정기구 설치 조례	전부개정	2	종로구, 서대문구	2026-12-18
+행정기구 설치 조례	일부개정	2	은평구, 양천구	2026-12-17
+환경 기본 조례	일부개정	2	서대문구, 서초구	2026-12-17
+
+[새 조례 구별 판정] 1150줄
+조례명(정규화)	만든 구	공포일	구	판정	비슷한 조례명	비교 방법	내용 유사도	원문링크
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	종로구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	중구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	용산구	확인 필요	직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	성동구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	광진구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	동대문구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	중랑구	확인 필요	직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	성북구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	강북구	확인 필요	직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	도봉구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	노원구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	은평구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	서대문구	확인 필요	지방공무원 직장협의회 설립ㆍ운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	마포구	확인 필요	공무원직장협의회의설립ㆍ운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	양천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	구로구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	금천구	확인 필요	공무원직장협의회의 설립ㆍ운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	영등포구	확인 필요	구공무원직장협의회의설립ㆍ운영에관한조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	동작구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	관악구	확인 필요	공무원직장협의회 설립ㆍ운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	서초구	확인 필요	지방공무원 직류 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	강남구	확인 필요	지방공무원 직장협의회의 설립ㆍ운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	송파구	확인 필요	지방공무원 직류 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공무원 직류 운영에 관한 조례	종로구	2026-12-18	강동구	없음	공무원 정원 조례	제목·본문	0.20	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197579&gubun=ELIS&conDatGubunCd=1
+공공자금 운용 및 관리 조례	종로구	2026-12-18	종로구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	중구	확인 필요	공공시설등 설치기금 설치 및 운용에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	용산구	확인 필요	재난관리기금 운용 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	광진구	비슷	공공자금 운용 및 관리에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	동대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	중랑구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	강북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	도봉구	확인 필요	청년기금 설치 및 운용 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	노원구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	서대문구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	마포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	양천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	강서구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	구로구	확인 필요	재난 관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	금천구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	영등포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	동작구	확인 필요	재난관리기금 운용관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	서초구	비슷	공공자금 운용 및 관리에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	강남구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리 조례	종로구	2026-12-18	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197587&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	종로구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	은평구	확인 필요	이호철 문학관 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+문학관 자료 수집 및 관리 조례	종로구	2026-12-18	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197549&gubun=ELIS&conDatGubunCd=0
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	종로구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	중구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	용산구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	성동구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	광진구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	동대문구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	중랑구	확인 필요	청사 부설주차장 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	성북구	확인 필요	공공청사 부설주차장 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	강북구	확인 필요	부설주차장의 설치비용 산정기준 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	도봉구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	노원구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	은평구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	서대문구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	마포구	확인 필요	청사 부설주차장 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	양천구	확인 필요	청사 부설주차장 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	강서구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	구로구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	금천구	확인 필요	부설주차장의 설치비용 산정기준 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	영등포구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	동작구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	관악구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	서초구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	강남구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	송파구	확인 필요	주차장 설치 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+부설주차장 설치 특례에 관한 조례	종로구	2026-12-18	강동구	확인 필요	주차장 설치 및 관리 조례	제목·본문	0.34	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197557&gubun=ELIS&conDatGubunCd=1
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	종로구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	중구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	용산구	확인 필요	지방공무원 정원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	광진구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	동대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	중랑구	확인 필요	지방공무원 정원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	성북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	강북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	도봉구	확인 필요	지방공무원 정원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	은평구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	서대문구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	마포구	확인 필요	지방공무원 정원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	양천구	확인 필요	지방공무원 정원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	강서구	확인 필요	지방공무원 정원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	영등포구	확인 필요	정원문화 확산 및 진흥에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	동작구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	서초구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	강남구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	송파구	확인 필요	지방공무원 정원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+정원문화 조성 및 진흥에 관한 조례	종로구, 서대문구	2026-12-18	강동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197559&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	종로구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	마포구	비슷	그냥해드림센터 설치 및 운영 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+그냥해드림센터 설치 및 운영에 관한 조례	종로구	2026-12-18	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197597&gubun=ELIS&conDatGubunCd=0
+지하안전관리에 관한 조례	종로구	2026-12-18	종로구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	중구	확인 필요	지하수 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	광진구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	동대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	중랑구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	성북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	강북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	도봉구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	은평구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	서대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	마포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	영등포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	동작구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	서초구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	강남구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	송파구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+지하안전관리에 관한 조례	종로구	2026-12-18	강동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197603&gubun=ELIS&conDatGubunCd=1
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	종로구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	중구	확인 필요	무허가건물 정비사업에 대한 보상금 지급 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	용산구	확인 필요	정비사업특별회계 설치 및 운용 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	성동구	확인 필요	무허가건물 정비사업에 대한 보상금 지급 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	광진구	확인 필요	정비사업 활성화 및 주민소통 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	중랑구	확인 필요	기업 유치 및 지원ㆍ경제정책 자문단 설치 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	성북구	확인 필요	무허가건물 정비사업에 대한 보상금 지급 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	강북구	확인 필요	정비사업 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	도봉구	확인 필요	구정자문단 설치 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	노원구	확인 필요	정비사업구역 빈집관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	은평구	확인 필요	정비사업특별회계 설치 및 운용 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	서대문구	확인 필요	무허가건물 정비사업에 대한 보상금 지급 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	마포구	확인 필요	무허가건물 정비사업에 대한 보상금 지급 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	양천구	확인 필요	무허가건물 정비사업에 대한 보상금지급 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	강서구	확인 필요	무허가건물 정비사업에 대한 보상금지급 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	구로구	확인 필요	무허가건물 정비사업에 대한 보상금 지급 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	금천구	확인 필요	정비사업구역 빈집 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	영등포구	확인 필요	무허가건물 정비사업에 대한 보상금 지급 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	동작구	확인 필요	정비사업특별회계 설치 및 운용 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	관악구	확인 필요	재개발ㆍ재건축사업 자문단 설치 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	서초구	확인 필요	구의회 민원자문단 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	강남구	확인 필요	정비사업 특별회계 설치 및 운용 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	송파구	확인 필요	정비사업 특별회계 설치 및 운용 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+정비사업 자문단 설치 및 운영에 관한 조례	종로구	2026-12-18	강동구	없음	무허가건물 정비사업에 대한 보상금 지급 조례	제목·본문	0.21	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197605&gubun=ELIS&conDatGubunCd=0
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	종로구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	중구	확인 필요	구의회 의정 홍보 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	용산구	확인 필요	구의회 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	광진구	확인 필요	구의회 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	동대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	중랑구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	성북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	강북구	비슷	구의회 정책지원관 운영ㆍ관리에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	도봉구	확인 필요	구의회 의정 홍보 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	노원구	확인 필요	구의회 의정 홍보 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	은평구	확인 필요	구의회 의정자문위원회 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	서대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	마포구	확인 필요	구의회 정례회 등의 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	양천구	비슷	구의회 정책지원관 운영ㆍ관리에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	구로구	비슷	구의회 정책지원관 운영ㆍ관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	금천구	확인 필요	구의회 의정 홍보 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	영등포구	확인 필요	구의회 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	동작구	확인 필요	구의회 의정자문위원회 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	관악구	비슷	구의회 정책지원관 설치 및 운영에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	서초구	확인 필요	구의회 의정 홍보 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	강남구	확인 필요	구의회 의정 홍보 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	송파구	확인 필요	구의회 의정자문위원회 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+구의회 정책지원관 운영 및 관리에 관한 조례	종로구	2026-12-18	강동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197571&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	중구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	광진구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	동대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+식품접객업 옥외영업에 관한 조례	광진구	2026-12-18	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197631&gubun=ELIS&conDatGubunCd=1
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	종로구	비슷	공공자금 운용 및 관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	중구	확인 필요	공공시설등 설치기금 설치 및 운용에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	용산구	확인 필요	재난관리기금 운용 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	성동구	비슷	공공자금 운용 및 관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	광진구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	동대문구	비슷	공공자금 운용 및 관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	중랑구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	강북구	비슷	공공자금 운용 및 관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	도봉구	확인 필요	청년기금 설치 및 운용 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	노원구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	서대문구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	마포구	비슷	공공자금 운용 및 관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	양천구	비슷	공공자금 운용 및 관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	강서구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	구로구	확인 필요	재난 관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	금천구	확인 필요	재난관리기금 운용ㆍ관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	영등포구	비슷	공공자금 운용 및 관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	동작구	확인 필요	재난관리기금 운용관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	관악구	비슷	공공자금 운용 및 관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	서초구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	강남구	비슷	공공자금 운용 및 관리 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+공공자금 운용 및 관리에 관한 조례	광진구	2026-12-18	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197665&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	광진구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	동대문구	확인 필요	관급공사 구민 우대고용에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	노원구	확인 필요	관급공사 구민 우대고용에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	마포구	확인 필요	관급공사 구민 우대고용에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	구로구	확인 필요	관급공사 구민 우대고용에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	금천구	확인 필요	관급공사 구민 우대고용에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	영등포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+관급공사 구민 우선고용에 관한 조례	광진구	2026-12-18	강동구	비슷	관급공사 구민 우선고용 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197641&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	광진구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	양천구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+독도교육 지원 조례	광진구, 양천구	2026-12-18	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197643&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	광진구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	동대문구	확인 필요	도박중독 예방 및 치료 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	중랑구	확인 필요	중독 예방 및 치료 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	성북구	비슷	청소년 도박중독 예방에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	강북구	확인 필요	중독 예방 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	도봉구	확인 필요	청소년 도박문제 예방 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	노원구	확인 필요	청소년 중독 예방 및 치료 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	은평구	비슷	청소년 도박중독 예방 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	서대문구	확인 필요	청소년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	양천구	확인 필요	청소년 중독 예방 및 치료 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	금천구	확인 필요	청소년 중독 예방 및 치료 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	영등포구	확인 필요	청소년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	관악구	비슷	청소년 도박중독 예방 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	서초구	확인 필요	청소년육성 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	송파구	비슷	청소년 도박중독 예방 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 도박중독 예방 및 지원 조례	광진구	2026-12-18	강동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197645&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	종로구	확인 필요	스마트도시 조성 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	중구	확인 필요	청소년 인재육성 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	용산구	확인 필요	스마트도시 조성 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	광진구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	동대문구	확인 필요	스마트도시 조성 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	성북구	확인 필요	청소년 인터넷중독 예방 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	도봉구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	노원구	확인 필요	스마트도시 조성 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	은평구	확인 필요	청소년의 건전한 인터넷ㆍ스마트폰 이용에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	서대문구	확인 필요	청소년 인터넷ㆍ스마트폰ㆍ게임 과의존 예방 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	양천구	확인 필요	스마트도시 조성 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	강서구	확인 필요	스마트도시 조성 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	구로구	확인 필요	스마트도시 조성 및 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	금천구	확인 필요	인터넷 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	동작구	확인 필요	스마트도시 조성 및 관리ㆍ운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	관악구	확인 필요	스마트도시 조성 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	서초구	확인 필요	스마트도시 조성 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	강남구	확인 필요	스마트도시 조성 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	송파구	확인 필요	스마트도시 조성 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+청소년 인터넷ㆍ스마트폰 과의존 예방 및 관리 조례	광진구	2026-12-18	강동구	없음	스마트도시 조성 및 운영에 관한 조례	제목·본문	0.27	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197647&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	광진구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+무인점포 안전관리에 관한 조례	광진구	2026-12-18	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197649&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	광진구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	서초구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+음식판매자동차 영업장소 지정 및 관리 등에 관한 조례	광진구	2026-12-18	강동구	비슷	음식판매자동차 영업장소 지정 등에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2197651&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	종로구	비슷	민주평화통일자문회의 종로구협의회 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	중구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	성동구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	광진구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	동대문구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	중랑구	비슷	민주평화통일자문회의 서울특별시 중랑구협의회 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	성북구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	강북구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	도봉구	비슷	민주평화통일자문회의 도봉구협의회 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	노원구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	은평구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	서대문구	확인 필요	평화 통일교육 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	마포구	비슷	민주평화통일자문회의 마포구협의회 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	양천구	비슷	민주평화통일자문회의 양천구협의회 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	강서구	비슷	민주평화통일자문회의 강서구협의회 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	구로구	확인 필요	민주평화통일자문회의 대행기관 운영 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	금천구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	영등포구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	동작구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	관악구	비슷	민주평화통일자문회의 관악구협의회 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	서초구	비슷	민주평화통일자문회의 서초구협의회 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	강남구	확인 필요	민주평화통일자문회의 대행기관 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	송파구	비슷	민주평화통일자문회의 송파구협의회 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주평화통일자문회의 은평구협의회 지원에 관한 조례	은평구	2026-11-26	강동구	내용 겹침	민주평화통일자문회의 대행기관 운영에 관한 조례	제목·본문	0.76	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190043&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	광진구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	강북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	도봉구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	은평구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	서대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	양천구	확인 필요	교육 활성화 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	금천구	비슷	민주시민교육 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	동작구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	강남구	확인 필요	다문화ㆍ세계시민교육 진흥에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+민주시민교육에 관한 조례	은평구	2026-11-26	강동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190011&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	종로구	확인 필요	이스포츠(전자스포츠) 진흥 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	성동구	확인 필요	이스포츠(전자스포츠) 진흥 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	광진구	확인 필요	스포츠클럽 육성 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	동대문구	확인 필요	스포츠클럽 육성 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	중랑구	확인 필요	스포츠클럽 지원 및 진흥에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	성북구	확인 필요	스포츠클럽 육성 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	강북구	확인 필요	이스포츠(전자스포츠) 진흥 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	도봉구	확인 필요	이스포츠(전자스포츠) 진흥 및 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	노원구	비슷	게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	은평구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	마포구	확인 필요	이스포츠(전자스포츠) 진흥 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	양천구	확인 필요	이스포츠(전자스포츠) 진흥 및 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	강서구	확인 필요	이스포츠(전자스포츠) 진흥 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	구로구	확인 필요	이스포츠(전자스포츠) 진흥 및 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	금천구	확인 필요	이스포츠 진흥 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	영등포구	확인 필요	스포츠클럽 육성 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	관악구	비슷	게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+게임산업 육성 및 이스포츠(전자스포츠) 활성화 지원에 관한 조례	은평구	2026-11-26	강동구	내용 겹침	이스포츠(전자스포츠) 진흥 및 지원 조례	제목·본문	0.58	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190013&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	종로구	확인 필요	복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	중구	확인 필요	문화재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	용산구	확인 필요	복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	성동구	확인 필요	장학재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	광진구	확인 필요	복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	중랑구	확인 필요	서울특별시 중랑문화재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	성북구	확인 필요	복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	강북구	확인 필요	강북문화재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	도봉구	확인 필요	문화재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	노원구	확인 필요	교육복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	은평구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	마포구	확인 필요	마포복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	양천구	확인 필요	복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	강서구	확인 필요	복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	구로구	확인 필요	희망복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	금천구	확인 필요	서울특별시 금천문화재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	영등포구	확인 필요	서울특별시 영등포문화재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	동작구	확인 필요	복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	관악구	확인 필요	문화재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	서초구	확인 필요	문화재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	강남구	확인 필요	복지재단 설립 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	송파구	확인 필요	문화재단 설립 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+평생돌봄복지재단 설립 및 운영에 관한 조례	은평구	2026-11-26	강동구	확인 필요	문화재단 설립 및 운영에 관한 조례	제목·본문	0.41	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190015&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	종로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	중구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	용산구	확인 필요	고령친화도시 구현을 위한 노인복지 증진 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	광진구	확인 필요	노인복지 및 고령친화도시 기본조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	동대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	중랑구	확인 필요	노인복지 및 고령친화도시 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	성북구	확인 필요	아동친화도시 조성에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	강북구	확인 필요	아동친화도시 조성에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	도봉구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	노원구	확인 필요	청년친화도시 조성에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	은평구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	서대문구	확인 필요	아동친화도시 조성에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	마포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	양천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	구로구	비슷	고령친화도시 조성 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	영등포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	동작구	확인 필요	아동친화도시 조성에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	서초구	확인 필요	노인복지증진 및 고령친화도시 조성을 위한 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	강남구	확인 필요	아동친화도시 조성에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	송파구	확인 필요	출산친화도시 조성에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+고령친화도시 조성에 관한 조례	은평구	2026-11-26	강동구	확인 필요	문화도시 조성 및 지원 조례	제목·본문	0.35	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190017&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	종로구	비슷	노인일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	중구	비슷	노인일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	용산구	비슷	노인 일자리 창출 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	광진구	비슷	노인일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	동대문구	비슷	노인일자리 창출 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	중랑구	비슷	노인일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	성북구	비슷	노인 일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	강북구	비슷	노인일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	도봉구	비슷	노인일자리 창출 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	노원구	비슷	노인일자리 창출 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	은평구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	서대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	마포구	비슷	노인 일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	양천구	비슷	노인일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	구로구	비슷	노인일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	금천구	확인 필요	청년일자리 창출 촉진에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	영등포구	비슷	노인일자리 창출 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	동작구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	서초구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	강남구	비슷	노인일자리 창출에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	송파구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+노인일자리 창출 및 지원 조례	은평구	2026-11-26	강동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190047&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	동대문구	확인 필요	주택 전월세 중개보수 비용 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	서대문구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	마포구	확인 필요	주택임대차 피해 예방 및 주택임차인 보호를 위한 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	구로구	확인 필요	주택 임대차 계약의 신고 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+주택 임대차 중개보수 지원에 관한 조례	서대문구	2026-12-16	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195329&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	용산구	확인 필요	버스노선조정위원회 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	서대문구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	금천구	확인 필요	어린이집 통학버스 안전에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+통학버스노동자 지원센터 설치 및 운영에 관한 조례	서대문구	2026-12-16	강동구	없음	이동노동자 지원센터 설치 및 운영에 관한 조례	제목·본문	0.25	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195331&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	광진구	확인 필요	동 문화행사 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	서대문구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	영등포구	비슷	국제문화행사 등에 대한 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	송파구	확인 필요	한성백제문화제 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+국제문화행사 지원에 관한 조례	서대문구	2026-12-16	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195335&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	서대문구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	강서구	확인 필요	구의회 소속 공무원 및 공무직 근로자 장례 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+주민 및 소속 공무원 딥페이크 대응 교육에 관한 조례	서대문구	2026-12-16	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195341&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	종로구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	중구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	용산구	확인 필요	건축물 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	성동구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	광진구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	동대문구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	중랑구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	성북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	강북구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	도봉구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	은평구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	서대문구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	마포구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	양천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	강서구	확인 필요	건축물 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	구로구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	금천구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	영등포구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	동작구	확인 필요	건축물 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	관악구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	서초구	비슷	녹색건축물 조성 활성화에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	강남구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	송파구	확인 필요	건축물관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+녹색건축물 조성 지원 조례	서대문구	2026-12-16	강동구	없음	건축물관리 조례	제목·본문	0.25	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195391&gubun=ELIS&conDatGubunCd=0
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	중구	확인 필요	유해야생동물 먹이주기 금지에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	광진구	확인 필요	야생동물에 의한 피해 보상 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	동대문구	확인 필요	유해야생동물 피해예방 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	중랑구	비슷	유해야생동물 먹이주기 금지구역 지정 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	성북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	강북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	도봉구	확인 필요	야생동물에 의한 피해보상 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	은평구	확인 필요	야생동물에 의한 피해보상 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	서대문구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	마포구	확인 필요	야생동물에 의한 피해 보상 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	금천구	확인 필요	유해야생동물 피해예방 및 관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	영등포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	서초구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+유해야생동물 먹이주기 금지구역 지정 등에 관한 조례	서대문구	2026-12-16	강동구	내용 겹침	유해야생동물 먹이주기 금지에 관한 조례	제목·본문	0.95	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195401&gubun=ELIS&conDatGubunCd=1
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	종로구	확인 필요	장애인 보조기구 수리 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	중구	확인 필요	중증장애인 자립생활 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	용산구	확인 필요	장애인 이동지원 보조기기 활용 촉진에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	성동구	확인 필요	장애인 이동 보조기기 수리 지원 등에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	광진구	확인 필요	장애인 전동보조기기 보험 가입 및 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	동대문구	확인 필요	장애인보조기기 수리 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	강북구	확인 필요	장애인 전동보조기기 보험 가입 및 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	도봉구	확인 필요	장애인 전동보조기기 보험 가입 및 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	마포구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	구로구	확인 필요	중증장애인자립생활지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	금천구	확인 필요	장애인 등을 위한 보조기기 지원 및 활용 촉진에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	동작구	확인 필요	중고령 중증장애인 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	서초구	확인 필요	장애인 전동보조기기 보험 가입 및 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	강남구	확인 필요	장애인 전동보조기기 보험 가입 및 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	송파구	확인 필요	중증장애인 자립생활 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+중증장애인 차량용 보조기기 지원 조례	마포구	2026-11-26	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2190115&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	양천구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	구로구	확인 필요	안양천지방정원 관리 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+안양천 수상레저시설 운영 및 관리 조례	양천구	2026-12-17	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2195935&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	종로구	확인 필요	산업재해 예방 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	중구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	용산구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	광진구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	동대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	중랑구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	성북구	확인 필요	산업재해 예방 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	강북구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	도봉구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	은평구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	서대문구	확인 필요	산업재해 예방에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	마포구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	양천구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	영등포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	동작구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	서초구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	강남구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	송파구	확인 필요	산업재해 예방 및 노동안전보건 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+중대재해 예방 및 관리에 관한 조례	양천구	2026-12-17	강동구	없음	산업재해 예방 및 노동안전보건지원 조례	제목·본문	0.21	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196011&gubun=ELIS&conDatGubunCd=0
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	양천구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	영등포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+화학물질 안전관리에 관한 조례	양천구	2026-12-17	강동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196013&gubun=ELIS&conDatGubunCd=1
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	중구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	동대문구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	성북구	확인 필요	폐의약품 처리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	강북구	확인 필요	폐의약품 처리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	노원구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	은평구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	서대문구	확인 필요	폐의약품 처리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	양천구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	강서구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	구로구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	금천구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	동작구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	서초구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	강남구	확인 필요	폐의약품 처리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	송파구	확인 필요	불용의약품 등의 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+폐의약품의 처리에 관한 조례	양천구	2026-12-17	강동구	내용 겹침	불용의약품 등의 관리에 관한 조례	제목·본문	0.67	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196021&gubun=ELIS&conDatGubunCd=0
+영양관리 조례	양천구	2026-12-17	종로구	확인 필요	영양관리 및 영양취약계층 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	용산구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	중랑구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	강북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	서대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	양천구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	동작구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	송파구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+영양관리 조례	양천구	2026-12-17	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196017&gubun=ELIS&conDatGubunCd=1
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	종로구	비슷	보훈회관 설치 및 운영 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	중구	비슷	보훈회관 설치 및 운영 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	용산구	비슷	보훈회관 설치 및 운영 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	광진구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	동대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	중랑구	비슷	보훈회관 설치 및 운영 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	성북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	강북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	도봉구	확인 필요	보훈회관 건립기금 설치 및 운용 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	은평구	비슷	보훈회관 설치 및 운영 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	서대문구	확인 필요	자치회관 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	마포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	양천구	확인 필요	문화회관 설치 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	구로구	확인 필요	구민회관 설치 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	영등포구	확인 필요	구민회관 설치 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	동작구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	서초구	비슷	보훈회관 설치 및 운영 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	강남구	비슷	보훈회관 설치 및 운영 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	송파구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+보훈회관 설치 및 운영에 관한 조례	동작구	2026-12-10	강동구	내용 겹침	보훈회관 설치 및 위탁운영에 관한 조례	제목·본문	0.54	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192815&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	종로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	광진구	비슷	상징물에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	중랑구	비슷	상징물에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	성북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	도봉구	비슷	상징물에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	서대문구	비슷	상징물에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	마포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	양천구	비슷	상징물에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	강서구	비슷	상징물 등에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	동작구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	관악구	비슷	상징물에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	서초구	비슷	상징물에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	강남구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	송파구	비슷	상징물에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+상징물 조례	동작구	2026-12-10	강동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192817&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	동작구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+세계청년대회 지원에 관한 조례	동작구	2026-12-10	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192899&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	중구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	용산구	비슷	명예구민증 수여에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	성북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	강북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	도봉구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	은평구	비슷	명예은평구민증 수여에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	서대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	마포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	양천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	영등포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	동작구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	서초구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	강남구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	송파구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+명예구민증 수여 조례	동작구	2026-12-10	강동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192901&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	영등포구	확인 필요	파크골프장 관리 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	동작구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+파크골프 활성화 및 지원 조례	동작구	2026-12-10	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192867&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	종로구	확인 필요	구명장 선정 및 육성에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	성동구	확인 필요	수제화 명장 선정 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	동대문구	확인 필요	명예구민 선정 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	중랑구	확인 필요	명예구민 선정 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	강북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	은평구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	마포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	양천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	강서구	확인 필요	명예구민 선정 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	구로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	영등포구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	동작구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	서초구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+명장 선정 및 지원에 관한 조례	동작구	2026-12-10	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192905&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	중구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	용산구	확인 필요	마음건강검진 및 상담 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	성동구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	광진구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	동대문구	확인 필요	마음건강검진ㆍ상담 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	중랑구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	성북구	확인 필요	청년지원 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	강북구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	도봉구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	노원구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	은평구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	서대문구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	마포구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	양천구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	강서구	확인 필요	청년지원 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	구로구	확인 필요	청년 지원 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	금천구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	영등포구	확인 필요	마음건강검진ㆍ상담 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	동작구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	관악구	확인 필요	청년 지원 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	서초구	확인 필요	청년 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	강남구	확인 필요	마음건강검진 및 상담 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	송파구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+청년 마음건강 증진 조례	동작구	2026-12-10	강동구	없음	청년 기본 조례	제목·본문	0.19	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192869&gubun=ELIS&conDatGubunCd=0
+지역서점 활성화에 관한 조례	동작구	2026-12-10	종로구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	중구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	성동구	확인 필요	독서문화 진흥을 위한 지역서점 활성화 및 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	동대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	중랑구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	성북구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	강북구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	도봉구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	노원구	확인 필요	독서문화 진흥을 위한 지역서점 지원에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	은평구	비슷	지역서점 활성화 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	서대문구	확인 필요	독서문화 진흥을 위한 지역서점 활성화 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	마포구	확인 필요	지역서점의 지원 및 생활문화공간으로서의 기능 확대에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	양천구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	강서구	확인 필요	독서문화 진흥을 위한 지역서점 활성화 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	구로구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	금천구	확인 필요	지역서점의 지원 및 생활문화공간으로서의 기능 확대에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	영등포구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	동작구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	관악구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	서초구	비슷	지역서점 활성화 지원 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	강남구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	송파구	비슷	지역서점 활성화 및 지원에 관한 조례	이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+지역서점 활성화에 관한 조례	동작구	2026-12-10	강동구	내용 겹침	독서문화 진흥을 위한 지역서점 활성화 및 지원에 관한 조례	제목·본문	0.54	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2192873&gubun=ELIS&conDatGubunCd=1
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	종로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	중구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	용산구	확인 필요	홍보대사 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	성동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	광진구	확인 필요	홍보대사 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	동대문구	확인 필요	구의회 정책지원관 운영 및 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	중랑구	확인 필요	구의회 정책지원관 운영 및 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	성북구	확인 필요	구의회 정책지원관 운영 및 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	강북구	확인 필요	구정홍보매체 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	도봉구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	노원구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	은평구	확인 필요	구의회 의정자문위원회 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	서대문구	확인 필요	구의회 정책지원관 운영 및 관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	마포구	확인 필요	홍보대사 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	양천구	확인 필요	구의회 정책지원관 운영ㆍ관리에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	강서구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	금천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	영등포구	확인 필요	구의회 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	동작구	확인 필요	홍보대사 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	관악구	확인 필요	구의회 정책지원관 설치 및 운영에 관한 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	서초구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	강남구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	송파구	확인 필요	구의회 의정자문위원회 설치 및 운영 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+구의회 의정 홍보 등에 관한 조례	서초구	2026-12-17	강동구	없음	구의회 의정자문위원회 설치 및 운영 조례	제목·본문	0.20	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196027&gubun=ELIS&conDatGubunCd=0
+가로수 조성 및 관리 조례	서초구	2026-12-17	종로구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	중구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	용산구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	성동구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	광진구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	동대문구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	중랑구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	성북구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	강북구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	도봉구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	노원구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	은평구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	서대문구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	마포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	양천구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	강서구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	구로구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	금천구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	영등포구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	동작구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	관악구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	서초구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	강남구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	송파구	정확		이름		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+가로수 조성 및 관리 조례	서초구	2026-12-17	강동구	없음		제목		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196031&gubun=ELIS&conDatGubunCd=1
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	종로구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	중구	확인 필요	재난 및 안전관리 기본조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	용산구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	성동구	확인 필요	재난 및 안전관리 기본조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	광진구	확인 필요	화재안전취약주택 피난구조설비 설치 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	동대문구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	중랑구	확인 필요	재난 및 안전관리 기본조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	성북구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	강북구	확인 필요	재난 및 안전관리 기본조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	도봉구	확인 필요	화재안전취약주택의 피난구조설비 설치 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	노원구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	은평구	확인 필요	재난 및 안전관리 기본조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	서대문구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	마포구	확인 필요	화재안전취약주택 피난구조설비 설치 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	양천구	확인 필요	재난 및 안전관리 기본조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	강서구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	구로구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	금천구	확인 필요	화재안전취약주택 피난구조설비 설치 지원 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	영등포구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	동작구	확인 필요	재난 및 안전관리 기본조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	관악구	확인 필요	재난 및 안전관리 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	서초구	만든 구				https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	강남구	확인 필요	재난 및 안전관리 기본조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	송파구	확인 필요	재난 및 안전관리 기본 조례	제목(본문 못 엶)		https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
+반지하주택 피난안전시설 설치 지원 및 관리에 관한 조례	서초구	2026-12-17	강동구	없음	재난 및 안전관리 기본 조례	제목·본문	0.12	https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2196083&gubun=ELIS&conDatGubunCd=0
