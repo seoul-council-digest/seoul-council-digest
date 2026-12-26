@@ -255,7 +255,7 @@ def main():
                 shutil.copy(rs, dst)
             figs.append(f'<figure><a href="img/ref_{i}.jpg"><img src="img/ref_{i}.jpg" alt="{e(name)} 레퍼런스 10장" loading="lazy"></a>'
                         f'<figcaption>{i}. {e(name)}</figcaption></figure>')
-        refs_html = ('<details><summary class="note">묶음에 든 상황별 레퍼런스 일곱 장 보기</summary>'
+        refs_html = ('<details open><summary class="note">상황별 레퍼런스 일곱 장 (ChatGPT 앱에서 그림이 안 보이면 여기서 번호를 보고 고릅니다)</summary>'
                      f'<div class="frames">{"".join(figs)}</div></details>')
     practice = ""
     if a.practice and os.path.exists(a.practice):

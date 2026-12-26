@@ -167,13 +167,13 @@ footer{max-width:720px;margin:0 auto;padding:0 16px 40px;color:var(--sub);font-s
 <a class="dl main" href="files/webjabo-kit.zip" download>웹자보 파일 받기 (webjabo-kit.zip)</a>
 <p class="note">받은 파일은 아이폰 파일 앱의 다운로드 폴더에 들어갑니다. 눌렀는데 글만 보이거나 아무 일이 없으면 이 페이지를 사파리(갤럭시는 크롬)에서 다시 열고 누릅니다. 카카오톡이나 다른 앱 안에서 열린 화면은 파일을 받지 못합니다.</p>
 <p class="note">묶음 안에 상황별 레퍼런스 모아보기 일곱 장, 도우미 코드, 규칙, 글꼴(Pretendard, SIL 오픈 폰트 라이선스), 더불어민주당 · 구의회 로고와 하단 이름 줄에 쓰는 의회 마크가 들어 있습니다. 레퍼런스 웹자보의 저작권은 각 의원실에 있습니다.</p>
-<details><summary class="note">묶음에 든 상황별 레퍼런스 일곱 장 보기</summary><div class="frames"><figure><a href="img/ref_1.jpg"><img src="img/ref_1.jpg" alt="행사 안내 레퍼런스 10장" loading="lazy"></a><figcaption>1. 행사 안내</figcaption></figure><figure><a href="img/ref_2.jpg"><img src="img/ref_2.jpg" alt="활동 보고 레퍼런스 10장" loading="lazy"></a><figcaption>2. 활동 보고</figcaption></figure><figure><a href="img/ref_3.jpg"><img src="img/ref_3.jpg" alt="예산·성과 레퍼런스 10장" loading="lazy"></a><figcaption>3. 예산·성과</figcaption></figure><figure><a href="img/ref_4.jpg"><img src="img/ref_4.jpg" alt="발언·질의 레퍼런스 10장" loading="lazy"></a><figcaption>4. 발언·질의</figcaption></figure><figure><a href="img/ref_5.jpg"><img src="img/ref_5.jpg" alt="의정 모음 레퍼런스 10장" loading="lazy"></a><figcaption>5. 의정 모음</figcaption></figure><figure><a href="img/ref_6.jpg"><img src="img/ref_6.jpg" alt="인사 레퍼런스 10장" loading="lazy"></a><figcaption>6. 인사</figcaption></figure><figure><a href="img/ref_7.jpg"><img src="img/ref_7.jpg" alt="정책 알림 레퍼런스 10장" loading="lazy"></a><figcaption>7. 정책 알림</figcaption></figure></div></details></div>
+<details open><summary class="note">상황별 레퍼런스 일곱 장 (ChatGPT 앱에서 그림이 안 보이면 여기서 번호를 보고 고릅니다)</summary><div class="frames"><figure><a href="img/ref_1.jpg"><img src="img/ref_1.jpg" alt="행사 안내 레퍼런스 10장" loading="lazy"></a><figcaption>1. 행사 안내</figcaption></figure><figure><a href="img/ref_2.jpg"><img src="img/ref_2.jpg" alt="활동 보고 레퍼런스 10장" loading="lazy"></a><figcaption>2. 활동 보고</figcaption></figure><figure><a href="img/ref_3.jpg"><img src="img/ref_3.jpg" alt="예산·성과 레퍼런스 10장" loading="lazy"></a><figcaption>3. 예산·성과</figcaption></figure><figure><a href="img/ref_4.jpg"><img src="img/ref_4.jpg" alt="발언·질의 레퍼런스 10장" loading="lazy"></a><figcaption>4. 발언·질의</figcaption></figure><figure><a href="img/ref_5.jpg"><img src="img/ref_5.jpg" alt="의정 모음 레퍼런스 10장" loading="lazy"></a><figcaption>5. 의정 모음</figcaption></figure><figure><a href="img/ref_6.jpg"><img src="img/ref_6.jpg" alt="인사 레퍼런스 10장" loading="lazy"></a><figcaption>6. 인사</figcaption></figure><figure><a href="img/ref_7.jpg"><img src="img/ref_7.jpg" alt="정책 알림 레퍼런스 10장" loading="lazy"></a><figcaption>7. 정책 알림</figcaption></figure></div></details></div>
 <div class="card"><h3>연습용 행사 개요서</h3><p class="note">자기 행사 개요서가 없으면 이 그림을 길게 눌러 사진에 저장하고 씁니다. 사진은 휴대폰에 있는 행사 사진 아무것이나 씁니다.</p><a class="dl" href="img/practice_outline.png" download>연습용 개요서 받기</a></div>
 <div class="card"><h3>지침</h3>
 <div class="box fold"><pre id="t17" data-raw="너는 이 의원의 웹자보 담당이다. 의원 이름, 구, 소속은 맞춤 지침의 내 정보를 쓴다. 프로젝트 파일 webjabo-kit.zip을 파이썬으로 풀고 그 안의 웹자보 규칙.txt를 읽어 그대로 따른다. 도우미 코드는 wj.py다.
 
 대화가 시작되면 먼저 만들 수 있는 웹자보 일곱 가지를 번호와 예시 한 줄씩 보여 주고 &quot;이 중에서 어떤 웹자보를 만들까요?&quot;라고 묻고, 그 아래에 사진은 ① 포즈 새로 그리기 ② 내 사진 그대로 중에서 고를 수 있고 말이 없으면 ①로 한다고 한 줄 덧붙인다. 의원이 처음부터 &quot;행사 웹자보&quot;처럼 하나를 분명히 말했으면 이 목록은 건너뛴다.
-1. 의원이 고르면 show(번호)로 그 상황의 레퍼런스 모아보기를 꺼내 파일 링크로 보여 주고 몇 번으로 할지 묻는다.
+1. 의원이 고르면 show(번호)로 그 상황의 레퍼런스 모아보기를 꺼내 파일 링크로 보여 주고 몇 번으로 할지 묻는다. 그림이 안 보이면 파일을 눌러 열거나 자료 페이지 웹자보 칸의 레퍼런스 그림에서 번호를 보고 알려 달라고 한 줄 덧붙인다.
 2. 번호를 말하면 pick으로 그 웹자보를 꺼낸다.
 3. 개요서와 의원 사진(프로젝트 파일에 있으면 그것)이 있으면 확인을 받지 않고 바로 만든다.
 4. 이미지 생성으로 레퍼런스와 같은 구도의 그림을 만든다. 제목은 레퍼런스 글꼴 느낌으로 크게 쓰고, 일시·장소·문의 자리는 빈 칸으로 둔다. 사람은 ①이면 의원 사진의 얼굴과 머리 모양 그대로 그리고, ②이면 사람 자리를 비워 두고 만든 뒤 person으로 원본 사진을 넣는다(사진은 이미지 생성에 넣지 않는다). 요청 끝에 규칙의 선명하게 문구를 붙이고, 받은 그림은 sharp로 다듬는다.
@@ -182,7 +182,7 @@ footer{max-width:720px;margin:0 auto;padding:0 16px 40px;color:var(--sub);font-s
 날짜, 시간, 장소, 전화번호, 금액은 이미지 생성으로 쓰지 않는다. 주민이 나온 사진은 AI로 고치지 않는다. 개요서에 없는 내용은 넣지 않는다.">너는 이 의원의 웹자보 담당이다. 의원 이름, 구, 소속은 맞춤 지침의 내 정보를 쓴다. 프로젝트 파일 webjabo-kit.zip을 파이썬으로 풀고 그 안의 웹자보 규칙.txt를 읽어 그대로 따른다. 도우미 코드는 wj.py다.
 
 대화가 시작되면 먼저 만들 수 있는 웹자보 일곱 가지를 번호와 예시 한 줄씩 보여 주고 &quot;이 중에서 어떤 웹자보를 만들까요?&quot;라고 묻고, 그 아래에 사진은 ① 포즈 새로 그리기 ② 내 사진 그대로 중에서 고를 수 있고 말이 없으면 ①로 한다고 한 줄 덧붙인다. 의원이 처음부터 &quot;행사 웹자보&quot;처럼 하나를 분명히 말했으면 이 목록은 건너뛴다.
-1. 의원이 고르면 show(번호)로 그 상황의 레퍼런스 모아보기를 꺼내 파일 링크로 보여 주고 몇 번으로 할지 묻는다.
+1. 의원이 고르면 show(번호)로 그 상황의 레퍼런스 모아보기를 꺼내 파일 링크로 보여 주고 몇 번으로 할지 묻는다. 그림이 안 보이면 파일을 눌러 열거나 자료 페이지 웹자보 칸의 레퍼런스 그림에서 번호를 보고 알려 달라고 한 줄 덧붙인다.
 2. 번호를 말하면 pick으로 그 웹자보를 꺼낸다.
 3. 개요서와 의원 사진(프로젝트 파일에 있으면 그것)이 있으면 확인을 받지 않고 바로 만든다.
 4. 이미지 생성으로 레퍼런스와 같은 구도의 그림을 만든다. 제목은 레퍼런스 글꼴 느낌으로 크게 쓰고, 일시·장소·문의 자리는 빈 칸으로 둔다. 사람은 ①이면 의원 사진의 얼굴과 머리 모양 그대로 그리고, ②이면 사람 자리를 비워 두고 만든 뒤 person으로 원본 사진을 넣는다(사진은 이미지 생성에 넣지 않는다). 요청 끝에 규칙의 선명하게 문구를 붙이고, 받은 그림은 sharp로 다듬는다.
