@@ -81,6 +81,11 @@ def parse(md):
         elif cur is not None and ln.startswith("### "):
             sub = ln[4:].strip()
             label = ""
+        elif cur is not None and ln.startswith("**(글)**"):
+            # 복사 상자 없이 글과 예시만 보이는 카드
+            cur["notes"].append({"title": sub, "lead": ln[len("**(글)**"):].strip(), "says": []})
+        elif cur is not None and ln.startswith("- 말해 보기: ") and cur["notes"]:
+            cur["notes"][-1]["says"].append(ln[len("- 말해 보기: "):].strip())
         elif cur is not None and ln.startswith("**("):
             label = re.sub(r"\*\*", "", ln).strip()
         elif cur is not None and ln.startswith("```"):
@@ -128,6 +133,8 @@ section.sec>p.lead{margin:0 0 12px;color:var(--sub);font-size:15px}
 .card h3{font-size:18px;font-weight:700;margin:0 0 4px}
 .card .note{margin:0 0 10px}
 .note{color:var(--sub);font-size:15px}
+.says{margin:0;padding-left:20px}
+.says li{margin:4px 0}
 .box{position:relative}
 pre{white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;background:#f8f9fb;border:1px solid var(--line);border-radius:12px;padding:14px;font:15px/1.65 'Pretendard',-apple-system,sans-serif;margin:0;color:#2a2e36}
 .box.fold pre{max-height:9.6em;overflow:hidden}
@@ -305,6 +312,9 @@ def main():
             part.append(f'<div class="card"><h3>{e(what)} 파일</h3><p class="note">{e(what)} 프로젝트의 출처 탭에 올립니다. '
                         f'매일 아침 새 자료로 바뀌니 한 달에 한 번쯤 새로 받아 바꿔 올립니다.</p>'
                         f'<a class="dl main" href="../files/{quote(fname)}" download="{e(fname)}">{e(fname)} 받기</a>{dl_note}</div>')
+        for nt in s["notes"]:
+            says = "".join(f"<li>{e(x)}</li>" for x in nt["says"])
+            part.append(f'<div class="card"><h3>{e(nt["title"])}</h3><p class="note">{e(nt["lead"])}</p><ul class="says">{says}</ul></div>')
         for it in s["items"]:
             n += 1
             pid = f"t{n}"
