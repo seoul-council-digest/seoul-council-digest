@@ -2,14 +2,14 @@
 
 입력
   --md   지침 문구.md (볼트의 강의 프로젝트 폴더). ## 0. ~ ## 7. 절 안의 ``` 문구 상자를 모두 뽑는다.
-  --kit  웹자보 레퍼런스 키트 폴더 (webjabo-kit.zip, 웹자보 지침.txt)
+  --kit  웹자보 레퍼런스 키트 폴더 (webjabo-kit.zip, 안에 웹자보 지침.txt)
   --refs 상황별 모아보기 그림 폴더 (refcat_1.jpg ~ refcat_7.jpg, 선택)
   --skip 자료 쪽에서 뺄 절 번호(쉼표로 여럿, 예: 3)
   --practice  연습용 개요서 그림(선택)
 
 출력
   docs/kit/index.html            구 고르기 + 복사 버튼 + 키트 내려받기
-  docs/kit/files/                webjabo-kit.zip, 웹자보 지침.txt, 글 다듬기 규칙.txt
+  docs/kit/files/                webjabo-kit (…).zip, 글 다듬기 규칙.txt
   docs/kit/img/                  상황별 모아보기 일곱 장(작게 줄임), 연습용 개요서
 
 문구 속 [○○구]·{구 주소}·{표 주소}는 쪽을 연 휴대폰에서 자바스크립트가 바꾼다.
@@ -32,7 +32,10 @@ sys.path.insert(0, os.path.join(ROOT, "ordinances"))
 from collect import GU_ORDER  # noqa: E402
 
 KIT_ZIP = "webjabo-kit.zip"
-KIT_GUIDE = "웹자보 지침.txt"  # ChatGPT는 zip을 스스로 열지 않아서 지침만 txt로 따로 올린다
+KIT_GUIDE = "웹자보 지침.txt"
+# 받는 파일 이름. ChatGPT는 zip을 스스로 열지 않고 이름만 보므로 이름에 할 일을 적는다. 줄이거나 바꾸면 시험을 다시 한다.
+# wj.py와 웹자보 규칙.txt가 webjabo-kit*.zip으로 찾으니 앞부분은 그대로 둔다
+KIT_OUT = "webjabo-kit (웹자보 만들어 줘 하면 이 zip을 먼저 풀고 웹자보 지침.txt부터 읽기).zip"
 # 매일 아침 tools/build_files.py가 docs/files/에 만드는 자료 파일 (절 번호: 파일 이름, 프로젝트 이름)
 # 라벨이 "파일 안 지침"인 문구 상자는 쪽에 보이지 않고 tools/guides/로 옮긴다. build_files.py가 자료 파일 맨 위에 넣는다
 DATA_FILES = {2: ("조례 동향 자료.txt", "조례 동향", "조례 동향 정리해 줘"), 7: ("5분발언 자료.txt", "5분발언 소재", "5분발언 소재 추천해 줘")}
@@ -246,12 +249,10 @@ def main():
         bad = z.testzip()
         if bad:
             sys.exit(f"키트 묶음이 깨졌습니다: {bad}")
-    shutil.copy(src, os.path.join(files_dir, KIT_ZIP))
+        if KIT_GUIDE not in z.namelist():
+            sys.exit(f"키트 묶음 안에 지침이 없습니다: {KIT_GUIDE}")
+    shutil.copy(src, os.path.join(files_dir, KIT_OUT))
     kit_mb = os.path.getsize(src) / 1e6
-    guide = os.path.join(a.kit, KIT_GUIDE)
-    if not os.path.exists(guide):
-        sys.exit(f"웹자보 지침 파일이 없습니다: {guide}")
-    shutil.copy(guide, os.path.join(files_dir, KIT_GUIDE))
     refs_html = ""
     if a.refs:
         figs = []
@@ -306,11 +307,10 @@ def main():
         part = [f'<section class="sec" id="{sid}"><h2>{e(s["title"])}</h2>']
         if s["no"] == 1:
             part.append(f"""<div class="card"><h3>웹자보 파일</h3>
-<p class="note">아래 두 파일을 모두 받아 웹자보 프로젝트의 출처 탭에 함께 올립니다. webjabo-kit.zip은 풀지 말고 그대로 올립니다. 내 사진 한 장도 올립니다. 그다음 "웹자보 만들어 줘"라고 말하면 됩니다.</p>
-<a class="dl main" href="files/{quote(KIT_GUIDE)}" download="{e(KIT_GUIDE)}">1. {e(KIT_GUIDE)} 받기</a>
-<a class="dl main" href="files/webjabo-kit.zip" download>2. webjabo-kit.zip 받기 ({kit_mb:.1f}MB)</a>
+<p class="note">웹자보 프로젝트의 출처 탭에 올립니다. 풀거나 이름을 바꾸지 말고 받은 그대로 올립니다. 내 사진 한 장도 함께 올립니다. 그다음 "웹자보 만들어 줘"라고 말하면 됩니다.</p>
+<a class="dl main" href="files/{quote(KIT_OUT)}" download="{e(KIT_OUT)}">웹자보 파일 받기 (zip, {kit_mb:.1f}MB)</a>
 {dl_note}
-<p class="note">webjabo-kit.zip 안에 상황별 레퍼런스 모아보기 일곱 장, 도우미 코드, 규칙, 글꼴(Pretendard, SIL 오픈 폰트 라이선스), 더불어민주당 · 구의회 로고와 하단 이름 줄에 쓰는 의회 마크가 들어 있습니다. 레퍼런스 웹자보의 저작권은 각 의원실에 있습니다.</p>
+<p class="note">zip 안에 지침과 규칙, 상황별 레퍼런스 모아보기 일곱 장, 도우미 코드, 글꼴(Pretendard, SIL 오픈 폰트 라이선스), 더불어민주당 · 구의회 로고와 하단 이름 줄에 쓰는 의회 마크가 들어 있습니다. 레퍼런스 웹자보의 저작권은 각 의원실에 있습니다.</p>
 {refs_html}</div>
 {practice}""")
         if s["no"] == 8 and writing:
