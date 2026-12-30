@@ -4,7 +4,7 @@
   docs/files/조례 동향 자료.txt   조례 동향 프로젝트용 (최근 30일 조례 · 여러 구가 손본 조례 · 새 조례 구별 판정)
   docs/files/5분발언 자료.txt     5분발언 소재 프로젝트용 (최근 30일 · 최근 90일 발언 · 구별 수집 상태)
 
-구역마다 [구역 이름] 줄 다음에 탭으로 나눈 표가 온다(첫 줄이 칸 이름).
+맨 위 [지침] 구역은 tools/guides/의 글이고, 그 아래 구역마다 [구역 이름] 줄 다음에 탭으로 나눈 표가 온다(첫 줄이 칸 이름).
 
 휴대폰에서 웹 페이지를 열지 못할 때 쓰도록 만든다. build_site.py 다음에 돈다.
 """
@@ -13,6 +13,7 @@ from datetime import date, datetime, timedelta, timezone
 
 
 DOCS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs")
+GUIDES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "guides")  # build_kit.py가 지침 문구.md에서 옮긴다
 KST = timezone(timedelta(hours=9))
 
 
@@ -27,6 +28,13 @@ def read(name):
 class Doc:
     def __init__(self):
         self.parts = []
+
+    def rules(self, name):
+        """파일 맨 위 [지침] 구역. 의원이 지침을 따로 붙여 넣지 않아도 되게 파일 안에 넣는다."""
+        p = os.path.join(GUIDES, name)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                self.parts.append("[지침] ChatGPT는 이 구역을 먼저 읽고 그대로 따른다\n" + f.read().strip())
 
     def guide(self, lines):
         self.parts.append("[안내]\n" + "\n".join(lines))
@@ -74,6 +82,7 @@ def main():
     new = kinds.get("제정", 0)
     rev = kinds.get("일부개정", 0) + kinds.get("전부개정", 0)
     wb = Doc()
+    wb.rules("조례 동향 자료.txt")
     wb.guide([
         "서울 25개 구 조례 동향 자료",
         stamp,
@@ -111,6 +120,7 @@ def main():
         return sum(1 for r in sp90 if a_ < (r.get("발언일") or "") <= b_)
     empty = [r["구"] for r in st if (r.get("수집 성공 여부") != "성공") or r.get("건수") in ("", "0")]
     wb = Doc()
+    wb.rules("5분발언 자료.txt")
     wb.guide([
         "서울 25개 구의회 5분 자유발언 자료",
         stamp,

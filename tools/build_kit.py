@@ -2,14 +2,14 @@
 
 입력
   --md   지침 문구.md (볼트의 강의 프로젝트 폴더). ## 0. ~ ## 7. 절 안의 ``` 문구 상자를 모두 뽑는다.
-  --kit  웹자보 레퍼런스 키트 폴더 (webjabo-kit.zip)
+  --kit  웹자보 레퍼런스 키트 폴더 (webjabo-kit.zip, 웹자보 지침.txt)
   --refs 상황별 모아보기 그림 폴더 (refcat_1.jpg ~ refcat_7.jpg, 선택)
   --skip 자료 쪽에서 뺄 절 번호(쉼표로 여럿, 예: 3)
   --practice  연습용 개요서 그림(선택)
 
 출력
   docs/kit/index.html            구 고르기 + 복사 버튼 + 키트 내려받기
-  docs/kit/files/                webjabo-kit.zip, 글 다듬기 규칙.txt
+  docs/kit/files/                webjabo-kit.zip, 웹자보 지침.txt, 글 다듬기 규칙.txt
   docs/kit/img/                  상황별 모아보기 일곱 장(작게 줄임), 연습용 개요서
 
 문구 속 [○○구]·{구 주소}·{표 주소}는 쪽을 연 휴대폰에서 자바스크립트가 바꾼다.
@@ -32,8 +32,11 @@ sys.path.insert(0, os.path.join(ROOT, "ordinances"))
 from collect import GU_ORDER  # noqa: E402
 
 KIT_ZIP = "webjabo-kit.zip"
+KIT_GUIDE = "웹자보 지침.txt"  # ChatGPT는 zip을 스스로 열지 않아서 지침만 txt로 따로 올린다
 # 매일 아침 tools/build_files.py가 docs/files/에 만드는 자료 파일 (절 번호: 파일 이름, 프로젝트 이름)
-DATA_FILES = {2: ("조례 동향 자료.txt", "조례 동향"), 7: ("5분발언 자료.txt", "5분발언 소재")}
+# 라벨이 "파일 안 지침"인 문구 상자는 쪽에 보이지 않고 tools/guides/로 옮긴다. build_files.py가 자료 파일 맨 위에 넣는다
+DATA_FILES = {2: ("조례 동향 자료.txt", "조례 동향", "조례 동향 정리해 줘"), 7: ("5분발언 자료.txt", "5분발언 소재", "5분발언 소재 추천해 줘")}
+GUIDES = os.path.join(ROOT, "tools", "guides")
 SITUATIONS = ["행사 안내", "활동 보고", "예산·성과", "발언·질의", "의정 모음", "인사", "정책 알림"]
 e = html.escape
 DAY_TITLES = [("월요일", "월요일 알림 문구"), ("수요일", "수요일 알림 문구"), ("매월", "매월 알림 문구"), ("매일", "매일 알림 문구")]
@@ -132,6 +135,7 @@ section.sec>p.lead{margin:0 0 12px;color:var(--sub);font-size:15px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 1px 2px rgba(16,24,40,.04)}
 .card h3{font-size:18px;font-weight:700;margin:0 0 4px}
 .card .note{margin:0 0 10px}
+.card a.dl+.note{margin-top:12px}
 .note{color:var(--sub);font-size:15px}
 .says{margin:0;padding-left:20px}
 .says li{margin:4px 0}
@@ -242,9 +246,12 @@ def main():
         bad = z.testzip()
         if bad:
             sys.exit(f"키트 묶음이 깨졌습니다: {bad}")
-        kit_n = len(z.namelist())
     shutil.copy(src, os.path.join(files_dir, KIT_ZIP))
     kit_mb = os.path.getsize(src) / 1e6
+    guide = os.path.join(a.kit, KIT_GUIDE)
+    if not os.path.exists(guide):
+        sys.exit(f"웹자보 지침 파일이 없습니다: {guide}")
+    shutil.copy(guide, os.path.join(files_dir, KIT_GUIDE))
     refs_html = ""
     if a.refs:
         figs = []
@@ -280,7 +287,7 @@ def main():
         wname = os.path.basename(a.writing)
         shutil.copy(a.writing, os.path.join(files_dir, wname))
         writing = (f'<div class="card"><h3>글 다듬기 규칙 파일</h3><p class="note">글 다듬기 프로젝트의 출처 탭에 올립니다. '
-                   f'AI가 쓴 글에 자주 나오는 패턴 22가지와 고치는 법이 들어 있습니다.</p>'
+                   f'그다음 "글 다듬어 줘"라고 말하고 글을 붙여 넣으면 됩니다. AI가 쓴 글에 자주 나오는 패턴 22가지와 고치는 법이 들어 있습니다.</p>'
                    f'<a class="dl main" href="files/{e(wname)}" download>{e(wname)} 받기</a>{dl_note}</div>')
 
     sections = parse(a.md)
@@ -299,23 +306,29 @@ def main():
         part = [f'<section class="sec" id="{sid}"><h2>{e(s["title"])}</h2>']
         if s["no"] == 1:
             part.append(f"""<div class="card"><h3>웹자보 파일</h3>
-<p class="note">웹자보 프로젝트에 올릴 묶음 파일 하나입니다({kit_mb:.1f}MB, 파일 {kit_n}개). 받은 webjabo-kit.zip을 풀지 말고 그대로 프로젝트의 출처 탭에 올립니다. 내 사진 한 장도 함께 올립니다.</p>
-<a class="dl main" href="files/webjabo-kit.zip" download>웹자보 파일 받기 (webjabo-kit.zip)</a>
+<p class="note">아래 두 파일을 모두 받아 웹자보 프로젝트의 출처 탭에 함께 올립니다. webjabo-kit.zip은 풀지 말고 그대로 올립니다. 내 사진 한 장도 올립니다. 그다음 "웹자보 만들어 줘"라고 말하면 됩니다.</p>
+<a class="dl main" href="files/{quote(KIT_GUIDE)}" download="{e(KIT_GUIDE)}">1. {e(KIT_GUIDE)} 받기</a>
+<a class="dl main" href="files/webjabo-kit.zip" download>2. webjabo-kit.zip 받기 ({kit_mb:.1f}MB)</a>
 {dl_note}
-<p class="note">묶음 안에 상황별 레퍼런스 모아보기 일곱 장, 도우미 코드, 규칙, 글꼴(Pretendard, SIL 오픈 폰트 라이선스), 더불어민주당 · 구의회 로고와 하단 이름 줄에 쓰는 의회 마크가 들어 있습니다. 레퍼런스 웹자보의 저작권은 각 의원실에 있습니다.</p>
+<p class="note">webjabo-kit.zip 안에 상황별 레퍼런스 모아보기 일곱 장, 도우미 코드, 규칙, 글꼴(Pretendard, SIL 오픈 폰트 라이선스), 더불어민주당 · 구의회 로고와 하단 이름 줄에 쓰는 의회 마크가 들어 있습니다. 레퍼런스 웹자보의 저작권은 각 의원실에 있습니다.</p>
 {refs_html}</div>
 {practice}""")
         if s["no"] == 8 and writing:
             part.append(writing)
         if s["no"] in DATA_FILES:
-            fname, what = DATA_FILES[s["no"]]
+            fname, what, say = DATA_FILES[s["no"]]
             part.append(f'<div class="card"><h3>{e(what)} 파일</h3><p class="note">{e(what)} 프로젝트의 출처 탭에 올립니다. '
-                        f'매일 아침 새 자료로 바뀌니 한 달에 한 번쯤 새로 받아 바꿔 올립니다.</p>'
+                        f'그다음 "{e(say)}"라고 말하면 됩니다. 매일 아침 새 자료로 바뀌니 한 달에 한 번쯤 새로 받아 바꿔 올립니다.</p>'
                         f'<a class="dl main" href="../files/{quote(fname)}" download="{e(fname)}">{e(fname)} 받기</a>{dl_note}</div>')
         for nt in s["notes"]:
             says = "".join(f"<li>{e(x)}</li>" for x in nt["says"])
             part.append(f'<div class="card"><h3>{e(nt["title"])}</h3><p class="note">{e(nt["lead"])}</p><ul class="says">{says}</ul></div>')
         for it in s["items"]:
+            if it["label"].startswith("파일 안 지침"):
+                os.makedirs(GUIDES, exist_ok=True)
+                with open(os.path.join(GUIDES, DATA_FILES[s["no"]][0]), "w", encoding="utf-8") as f:
+                    f.write(it["text"] + "\n")
+                continue
             n += 1
             pid = f"t{n}"
             head, rest = card_title(it["label"])
@@ -336,7 +349,7 @@ def main():
 <style>{CSS}</style></head><body>
 <header class="top"><div class="wrap"><nav><a href="../index.html">처음으로</a><a href="../speeches.html">5분 자유발언</a><a href="../ordinances.html">조례</a></nav>
 <h1>휴대폰 하나로 끝내는<br>의정활동</h1>
-<p>ChatGPT에 붙여 넣을 문구와 파일을 모아 둔 곳입니다. 프로젝트를 지웠거나 휴대폰을 바꿨으면 여기서 다시 복사합니다.</p></div></header>
+<p>ChatGPT 프로젝트에 올릴 파일과 붙여 넣을 문구를 모아 둔 곳입니다. 프로젝트를 지웠거나 휴대폰을 바꿨으면 여기서 다시 받습니다.</p></div></header>
 <div class="bar"><div class="wrap"><div class="pick"><label for="gu" class="note" style="display:block;margin:0 2px 6px;font-weight:600;color:var(--ink)">우리 구</label>
 <select id="gu"><option value="">구를 고르세요</option>{options}</select>
 <p id="guwarn">구를 고르면 문구 속 [○○구]와 주소가 우리 구로 바뀝니다.</p></div>
